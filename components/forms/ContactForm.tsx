@@ -86,7 +86,7 @@ export function ContactForm({ token, initialKey }: { token: string; initialKey: 
     <>
       <form ref={formRef} action={action} onSubmit={onSubmit} noValidate aria-busy={pending} className="relative">
         <fieldset className="m-0 min-w-0 border-0 p-0">
-          <legend className="mb-2 w-full pb-[10px] text-[calc(1.275rem+0.3vw)] leading-[1.2] xl:text-[1.5rem]">{contactPage.formLegend}</legend>
+          <legend className="mb-2 w-full pb-[10px] text-[calc(1.275rem+0.3vw)] leading-[1.56] xl:text-[1.5rem]">{contactPage.formLegend}</legend>
           <div className="mb-4">
             <span>
               <strong>*</strong> {contactPage.requiredNote}
@@ -156,7 +156,7 @@ export function ContactForm({ token, initialKey }: { token: string; initialKey: 
 
         <fieldset className="m-0 min-w-0 border-0 p-0">
           <div className="mb-4">
-            <span id={`${id("consent")}-lbl`} className={`mb-2 inline-block ${errors.consent ? "text-danger" : ""}`}>
+            <span id={`${id("consent")}-lbl`} className={`inline-block ${errors.consent ? "text-danger" : ""}`}>
               {contactForm.consent.legend}
               <span aria-hidden="true">&nbsp;*</span>
             </span>
@@ -166,7 +166,7 @@ export function ContactForm({ token, initialKey }: { token: string; initialKey: 
               </span>
             ) : null}
             <fieldset className="m-0 border-0 p-0" aria-labelledby={`${id("consent")}-lbl`} aria-describedby={errors.consent ? `${id("consent")}-msg` : undefined}>
-              <div className="mr-4 inline-block min-h-6 pl-6">
+              <div className="mr-4 mb-[0.125rem] inline-block min-h-6 pl-[1.5em]">
                 <input
                   id={id("consent")}
                   type="checkbox"
@@ -174,7 +174,7 @@ export function ContactForm({ token, initialKey }: { token: string; initialKey: 
                   defaultChecked={values?.consent ?? false}
                   required
                   aria-invalid={Boolean(errors.consent)}
-                  className={`float-left -ml-6 mt-1 h-4 w-4 rounded-[0.25em] border ${errors.consent ? "border-danger" : "border-[#dee2e6]"}`}
+                  className={`float-left -ml-[1.5em] mt-[0.25em] h-[1em] w-[1em] rounded-[0.25em] border ${errors.consent ? "border-danger" : "border-[#dee2e6]"}`}
                 />
                 <label htmlFor={id("consent")} className={errors.consent ? "text-danger" : ""}>
                   {contactForm.consent.label}
@@ -218,7 +218,7 @@ function inputClass(invalid: boolean) {
 function Field({ id, name, label, error, children }: { id: string; name: string; label: string; error?: string; children: ReactNode }) {
   return (
     <div className="mb-4" data-field={name}>
-      <label htmlFor={id} className={`mb-2 inline-block ${error ? "text-danger" : ""}`}>
+      <label htmlFor={id} className={`inline-block ${error ? "text-danger" : ""}`}>
         {label}
         <span aria-hidden="true">&nbsp;*</span>
       </label>

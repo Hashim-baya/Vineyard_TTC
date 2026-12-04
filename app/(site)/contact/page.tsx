@@ -29,8 +29,14 @@ export default function ContactPage() {
       <PageTitle title={contactPage.bannerTitle} crumbs={contactPage.breadcrumb} />
       <section className="py-[100px]">
         <div className="container-bs">
-          <h2>{contactPage.heading}</h2>
-          <h2 className="mt-[1.5rem]">{contactPage.formHeading}</h2>
+          {/* com_contact: the heading sits in a Bootstrap .row next to the (empty) contact-address column (mb-4). */}
+          <div className="-mx-[15px] flex flex-wrap">
+            <h2 className="w-full shrink-0 px-[15px]">{contactPage.heading}</h2>
+            <div className="flex-[1_0_0%] px-[15px]">
+              <div className="mb-6" />
+            </div>
+          </div>
+          <h2>{contactPage.formHeading}</h2>
           <Suspense fallback={<ContactForm token="" initialKey="" />}>
             <ContactFormWithToken />
           </Suspense>
