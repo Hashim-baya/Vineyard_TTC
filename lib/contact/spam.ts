@@ -30,12 +30,17 @@ export function issueFormToken(now = Date.now()): string {
   return `${payload}.${sign(payload)}`;
 }
 
-export type TokenCheck = { ok: true } | { ok: false; reason: "missing" | "forged" | "too-fast" | "expired" };
+export type TokenCheck = { ok: true } | { ok: false; reason: "missing" | "forged" | "too-fast" | "expired" | "unconfigured" };
 
 export function verifyFormToken(token: unknown, now = Date.now()): TokenCheck {
   if (typeof token !== "string" || !token.includes(".")) return { ok: false, reason: "missing" };
   const [payload, mac] = token.split(".", 2);
-  const expected = sign(payload);
+  let expected: string;
+  try {
+    expected = sign(payload);
+  } catch {
+    return { ok: false, reason: "unconfigured" }; // no CONTACT_FORM_SECRET in production: fail safely
+  }
   const a = Buffer.from(mac);
   const b = Buffer.from(expected);
   if (a.length !== b.length || !timingSafeEqual(a, b)) return { ok: false, reason: "forged" };

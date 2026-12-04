@@ -67,6 +67,17 @@ describe("form token", () => {
     expect(verifyFormToken("", T0)).toEqual({ ok: false, reason: "missing" });
     expect(verifyFormToken(null, T0)).toEqual({ ok: false, reason: "missing" });
   });
+  it("fails safely instead of throwing when CONTACT_FORM_SECRET is missing in production", () => {
+    const t = issueFormToken(T0);
+    vi.stubEnv("NODE_ENV", "production");
+    vi.stubEnv("CONTACT_FORM_SECRET", "");
+    try {
+      expect(() => issueFormToken(T0)).toThrow(/CONTACT_FORM_SECRET/);
+      expect(verifyFormToken(t, T0 + MIN_FILL_MS)).toEqual({ ok: false, reason: "unconfigured" });
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
 });
 
 describe("rate limiter", () => {

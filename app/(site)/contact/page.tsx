@@ -16,7 +16,15 @@ export const metadata: Metadata = {
 /** Per-request token and idempotency key (spam protection), streamed into the otherwise static page. */
 async function ContactFormWithToken() {
   await connection();
-  return <ContactForm token={issueFormToken()} initialKey={randomUUID()} />;
+  let token = "";
+  try {
+    token = issueFormToken();
+  } catch (error) {
+    // Missing CONTACT_FORM_SECRET in production (docs/contact-form.md): the form still renders, without a
+    // token, so every submission fails safely with the failure message instead of the page breaking.
+    console.error(`[contact] ${error instanceof Error ? error.message : String(error)}`);
+  }
+  return <ContactForm token={token} initialKey={randomUUID()} />;
 }
 
 /**
