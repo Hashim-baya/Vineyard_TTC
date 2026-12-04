@@ -1,0 +1,76 @@
+/*
+ * sppagebuilder.css (.sppb-addon-person, .person-content-show-on-hover, .person-content-position-bottom-left)
+ * and the per-addon inline CSS on the About page (gradient overlay, social icons 30px, information padding).
+ */
+.image {
+  position: relative;
+  overflow: hidden;
+}
+.image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Hover overlay: hidden until the card is hovered (or a social link inside it is focused). */
+.hover {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  background: linear-gradient(45deg, rgba(127, 0, 255, 0.8) 0%, rgba(225, 0, 255, 0.7) 100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.4s;
+}
+.person:hover .hover,
+.hover:focus-within {
+  opacity: 1;
+  visibility: visible;
+}
+.hoverWrap {
+  width: 100%;
+  padding: 30px;
+}
+
+.social {
+  display: block;
+  margin: 10px -5px 0;
+  padding: 0;
+  list-style: none;
+}
+.social li {
+  display: inline-block;
+  margin: 0 5px;
+}
+.social a {
+  display: block;
+  color: #999;
+  font-size: 30px;
+  line-height: 14px;
+}
+.social a:hover,
+.social a:focus {
+  color: #666;
+}
+
+.information {
+  padding: 15px 0 15px 15px;
+  background: #fff;
+}
+.information > span {
+  display: block;
+}
+.name {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.56;
+}
+.designation {
+  margin-top: 5px;
+  color: rgba(0, 0, 0, 0.4);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.56;
+}

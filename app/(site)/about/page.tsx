@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PageTitle } from "@/components/layout/PageTitle";
+import { Accordion } from "@/components/sppb/Accordion";
+import { Clients } from "@/components/sppb/Clients";
+import { Divider } from "@/components/sppb/Divider";
+import { ModalButton } from "@/components/sppb/ModalButton";
+import { PersonCard } from "@/components/sppb/PersonCard";
+import { Wow } from "@/components/sppb/Wow";
 import { about } from "@/lib/content/about";
-import { clients } from "@/lib/content/shared";
 import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
@@ -11,64 +17,118 @@ export const metadata: Metadata = {
 };
 
 /**
- * About. Stage 3: banner + all original content (including accordion and pop-up text) in original order.
- * Stage 4 adds the faithful layout: award image, accordion, team cards with hover social icons and pop-ups.
+ * Vertical padding of the nested section inside each accordion panel on the original
+ * (Mission and Vision 5px, Values 75px), which sets the open panel's height.
  */
+const panelSectionPadding = ["py-[5px]", "py-[5px]", "py-[75px]"];
+
+/** About: the original SP Page Builder page, section by section (paddings and colours from its inline CSS). */
 export default function AboutPage() {
+  const { intro, award, accordion, team } = about;
+  const awardImage = images[award.image];
   return (
     <>
       <PageTitle title={about.title} crumbs={[{ label: "Home", href: "/" }, { label: about.title, href: null }]} />
-      <div className="container-bs py-[60px]">
-        <section className="mb-8">
-          <p>{about.intro.kicker}</p>
-          <h2>{about.intro.heading}</h2>
-          <p>{about.intro.text}</p>
-        </section>
-        <section className="mb-8">
-          <p>{about.award.caption}</p>
-          {about.accordion.map((a) => (
-            <div key={a.title}>
-              <h3>{a.title}</h3>
-              {a.paragraphs?.map((p) => <p key={p}>{p}</p>)}
-              {a.list ? (
-                <ul>
-                  {a.list.map((l) => (
-                    <li key={l}>{l}</li>
-                  ))}
-                </ul>
-              ) : null}
+
+      {/* Who we are (padding 70px 0 30px) */}
+      <section className="sppb-section pt-[70px] pb-[30px]">
+        <div className="container-bs text-center">
+          <Wow animation="fadeInUp" delay={100}>
+            <h6>
+              <span>{intro.kicker}</span>
+            </h6>
+          </Wow>
+          <Wow animation="fadeInUp" delay={300}>
+            <h2>{intro.heading}</h2>
+          </Wow>
+          <Divider center />
+          <Wow animation="fadeInUp" delay={200}>
+            <p>{intro.text}</p>
+          </Wow>
+        </div>
+      </section>
+
+      {/* Award image + accordion (padding 30px 0 75px) */}
+      <section className="sppb-section pt-[30px] pb-[75px]">
+        <div className="container-bs">
+          <div className="sppb-row">
+            <div className="sppb-col sppb-col-6">
+              <Wow animation="fadeInLeft" delay={200}>
+                <div className="overflow-hidden rounded-[10px]">
+                  <Image
+                    src={awardImage.src}
+                    width={awardImage.width}
+                    height={awardImage.height}
+                    alt={awardImage.alt}
+                    sizes="(min-width: 1400px) 630px, (min-width: 768px) 50vw, 100vw"
+                    className="block h-auto w-full rounded-[10px]"
+                  />
+                </div>
+              </Wow>
+              <p className="text-center">
+                <strong>{award.caption}</strong>
+              </p>
             </div>
-          ))}
-        </section>
-        <section className="mb-8">
-          <h2>{about.team.heading}</h2>
-          <p>{about.team.text}</p>
-          {about.team.members.map((m) => (
-            <article key={m.name} className="mb-6">
-              <h3>{m.name}</h3>
-              <p>{m.role}</p>
-              {m.bio.paragraphs.map((p) => (
-                <p key={p}>{p}</p>
-              ))}
-              {m.bio.list.length ? (
-                <ul>
-                  {m.bio.list.map((l) => (
-                    <li key={l}>{l}</li>
-                  ))}
-                </ul>
-              ) : null}
-            </article>
-          ))}
-        </section>
-        <section>
-          <h3>{clients.heading}</h3>
-          <ul className="list-none p-0">
-            {clients.logos.map((k) => (
-              <li key={k}>{images[k].alt}</li>
+            <div className="sppb-col sppb-col-6">
+              <Wow animation="fadeInRight" delay={400} className="mb-[30px]">
+                <Accordion
+                  items={accordion.map((item, i) => ({
+                    title: item.title,
+                    content: (
+                      <div className={panelSectionPadding[i]}>
+                        {item.paragraphs?.map((p) => <p key={p}>{p}</p>)}
+                        {item.list ? (
+                          <ul>
+                            {item.list.map((l) => (
+                              <li key={l}>{l}</li>
+                            ))}
+                          </ul>
+                        ) : null}
+                      </div>
+                    ),
+                  }))}
+                />
+              </Wow>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet the team: heading (background #f9f9f9, padding 70px 0) */}
+      <section className="sppb-section bg-[#f9f9f9] py-[70px]">
+        <div className="container-bs text-center">
+          <h3 className="mb-2 inline-block">{team.heading}</h3>
+          <p>{team.text}</p>
+        </div>
+      </section>
+
+      {/* Meet the team: person cards with "Learn More" pop-ups (background #f9f9f9, padding 0 0 40px) */}
+      <section className="sppb-section bg-[#f9f9f9] pb-[40px]">
+        <div className="container-bs">
+          <div className="sppb-row">
+            {team.members.map((m, i) => (
+              <div key={m.name} className={`sppb-col sppb-col-lg-4 ${i < team.members.length - 1 ? "mb-[20px]" : ""}`}>
+                <PersonCard image={images[m.image]} name={m.name} designation={m.role} social={m.social}>
+                  <ModalButton label={team.buttonLabel} title={m.name}>
+                    {m.bio.paragraphs.map((p) => (
+                      <p key={p}>{p}</p>
+                    ))}
+                    {m.bio.list.length ? (
+                      <ul>
+                        {m.bio.list.map((l) => (
+                          <li key={l}>{l}</li>
+                        ))}
+                      </ul>
+                    ) : null}
+                  </ModalButton>
+                </PersonCard>
+              </div>
             ))}
-          </ul>
-        </section>
-      </div>
+          </div>
+        </div>
+      </section>
+
+      <Clients />
     </>
   );
 }

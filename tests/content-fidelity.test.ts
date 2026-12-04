@@ -138,6 +138,17 @@ describe("content matches the original site verbatim", () => {
     expectAllInOriginal("team social links", urls);
   });
 
+  it("no team card links to another person's social accounts (Stage 4 decision, audit I-11)", () => {
+    const [susan, adeya, saida] = about.team.members;
+    const susanUrls = Object.values(susan.social);
+    expect(susanUrls).toHaveLength(3);
+    for (const doctor of [adeya, saida]) {
+      for (const url of Object.values(doctor.social)) expect(susanUrls).not.toContain(url);
+    }
+    expect(Object.values(saida.social)).not.toContain(adeya.social.linkedin);
+    expect(adeya.social).toEqual({ linkedin: "https://www.linkedin.com/in/favours-adeya-60a800184" });
+  });
+
   it("home counter values match the original data-to attributes", () => {
     expect(home.counters.items.map((c) => c.value)).toEqual([30, 3, 3, 3]);
   });

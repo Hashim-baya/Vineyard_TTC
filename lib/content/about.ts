@@ -37,9 +37,9 @@ export const about = {
     text: "We are a team of experts, 3 Counselling Psychologists, 2 Medical Practioners and 2 Professional Secretaries that make a complete team to meet your need.",
     buttonLabel: "Learn More",
     /**
-     * Hover social links are reproduced exactly as published on the original site.
-     * Note (docs/website-audit.md I-11): the two doctors' cards reuse Susan Muga's Facebook/Twitter
-     * and Dr Adeya's LinkedIn. Kept as-is pending owner confirmation.
+     * Hover social links. Stage 4 decision (docs/website-audit.md I-11): links that identify another person's
+     * accounts are not retained. On the original both doctors' cards reused Susan Muga's Facebook/Twitter and
+     * Dr Saida's card reused Dr Adeya's LinkedIn; those links are removed. Only each person's own links remain.
      */
     members: [
       {
@@ -63,8 +63,6 @@ export const about = {
         role: "Medical Practioner",
         image: "teamAdeya",
         social: {
-          facebook: "https://www.facebook.com/daisy.muga.35",
-          twitter: "https://twitter.com/daisymuga",
           linkedin: "https://www.linkedin.com/in/favours-adeya-60a800184",
         },
         bio: {
@@ -79,11 +77,7 @@ export const about = {
         name: "Dr Saida Salim",
         role: "Medical Practitioner",
         image: "teamSaida",
-        social: {
-          facebook: "https://www.facebook.com/daisy.muga.35",
-          twitter: "https://twitter.com/daisymuga",
-          linkedin: "https://www.linkedin.com/in/favours-adeya-60a800184",
-        },
+        social: {},
         bio: {
           paragraphs: [
             "Patient-focused medical practitioner with background delivering attentive care. Focused on evaluating patients and making accurate diagnoses for proper treatment planning and disease prevention. Excellent problem-solver skilled at making high-risk decisions under immense pressure.",
@@ -96,7 +90,7 @@ export const about = {
       name: string;
       role: string;
       image: ImageKey;
-      social: { facebook: string; twitter: string; linkedin: string };
+      social: { facebook?: string; twitter?: string; linkedin?: string };
       bio: { paragraphs: readonly string[]; list: readonly string[] };
     }[],
   },

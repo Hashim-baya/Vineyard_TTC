@@ -38,6 +38,13 @@
       max-width: 50%;
     }
   }
+  /* Columns that stay full width up to 991.98px (e.g. the About team cards). */
+  @media (min-width: 992px) {
+    .sppb-col-lg-4 {
+      flex-basis: 33.333333%;
+      max-width: 33.333333%;
+    }
+  }
   .sppb-row-overlay {
     position: absolute;
     inset: 0;

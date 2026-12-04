@@ -1,0 +1,101 @@
+/* Button: per-addon inline CSS (#50ABC8, hover #3F3477) on .sppb-btn */
+.button {
+  background-color: #50abc8;
+}
+.button:hover,
+.button:focus {
+  background-color: #3f3477;
+}
+
+/* magnific-popup.css: .mfp-bg / .mfp-wrap / .mfp-container / .mfp-content / .white-popup-block / .mfp-close */
+.locked {
+  overflow: hidden;
+}
+
+.dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden auto;
+  background: transparent;
+  color: inherit;
+}
+.dialog::backdrop {
+  background: #0b0b0b;
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+.dialog.ready::backdrop {
+  opacity: 0.8;
+}
+
+.container {
+  box-sizing: border-box;
+  display: flex;
+  min-height: 100%;
+  align-items: center;
+  padding: 0 6px;
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+.ready .container {
+  opacity: 1;
+}
+
+.block {
+  position: relative;
+  width: 100%;
+  margin: 40px auto;
+  padding: 20px 30px;
+  background: #fff;
+  text-align: left;
+  cursor: auto;
+}
+@media (min-width: 768px) {
+  .block {
+    max-width: 760px;
+    height: 440px;
+  }
+}
+.inner > :last-child {
+  margin-bottom: 0;
+}
+
+.close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0 0 18px; /* the original renders the glyph centred in the 44px box */
+  border: 0;
+  background: transparent;
+  color: #333;
+  font-family: Arial, Baskerville, monospace;
+  font-size: 28px;
+  font-style: normal;
+  line-height: 44px;
+  text-align: center;
+  opacity: 0.65;
+  cursor: pointer;
+}
+.close:hover,
+.close:focus {
+  opacity: 1;
+}
+.close:active {
+  top: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog::backdrop,
+  .container {
+    transition: none;
+  }
+}
