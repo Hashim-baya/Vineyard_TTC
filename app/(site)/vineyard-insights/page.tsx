@@ -36,6 +36,7 @@ export default function InsightsPage() {
                           width={img.width}
                           height={img.height}
                           alt=""
+                          priority
                           sizes="(min-width: 1400px) 410px, (min-width: 992px) 33vw, 100vw"
                           className="block h-auto w-full rounded-t-[3px]"
                         />

@@ -60,6 +60,7 @@ export default function AboutPage() {
                     width={awardImage.width}
                     height={awardImage.height}
                     alt={awardImage.alt}
+                    priority
                     sizes="(min-width: 1400px) 630px, (min-width: 768px) 50vw, 100vw"
                     className="block h-auto w-full rounded-[10px]"
                   />
