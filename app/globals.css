@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens copied from the original site (docs/design-reference.md):
+ * Helix Ultimate preset 5 + SP Page Builder inline styles + Bootstrap 5 defaults.
+ */
+@theme {
+  /* Bootstrap 5 breakpoints used by the original template */
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-2xl: 1400px;
+
+  --font-sans: var(--font-montserrat), "Montserrat", sans-serif;
+
+  --color-primary: #00aeef;
+  --color-primary-hover: #044cd0;
+  --color-ink: #252525;
+  --color-ink-muted: #4a4a4a;
+  --color-footer: #171717;
+  --color-footer-link: #a2a2a2;
+  --color-section: #f6f8f9;
+  --color-section-alt: #f9f9f9;
+  --color-sppb-button: #4eaac8;
+  --color-danger: #a51f18;
+}
+
+/* Bootstrap .container (the original's content width), padding 15px as in Helix Ultimate. */
+@utility container-bs {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 15px;
+  @media (min-width: 576px) {
+    max-width: 540px;
+  }
+  @media (min-width: 768px) {
+    max-width: 720px;
+  }
+  @media (min-width: 992px) {
+    max-width: 960px;
+  }
+  @media (min-width: 1200px) {
+    max-width: 1140px;
+  }
+  @media (min-width: 1400px) {
+    max-width: 1320px;
+  }
+}
+
+/* Visually hidden but available to assistive technology (Bootstrap .visually-hidden). */
+@utility visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+@layer base {
+  /* Helix inline settings: body Montserrat 16px / 1.56; 14px at 768–991px; 13px below 768px. */
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.56;
+    color: var(--color-ink);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (min-width: 768px) and (max-width: 991px) {
+    body {
+      font-size: 14px;
+    }
+  }
+  @media (max-width: 767px) {
+    body {
+      font-size: 13px;
+    }
+  }
+
+  /* Bootstrap 5 reboot heading scale (with its responsive font sizing below 1200px). */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin: 0 0 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  h1 {
+    font-size: calc(1.375rem + 1.5vw);
+  }
+  h2 {
+    font-size: calc(1.325rem + 0.9vw);
+  }
+  h3 {
+    font-size: calc(1.3rem + 0.6vw);
+  }
+  h4 {
+    font-size: calc(1.275rem + 0.3vw);
+  }
+  h5 {
+    font-size: 1.25rem;
+  }
+  h6 {
+    font-size: 1rem;
+  }
+  @media (min-width: 1200px) {
+    h1 {
+      font-size: 2.5rem;
+    }
+    h2 {
+      font-size: 2rem;
+    }
+    h3 {
+      font-size: 1.75rem;
+    }
+    h4 {
+      font-size: 1.5rem;
+    }
+  }
+
+  p {
+    margin: 0 0 1rem;
+  }
+  ul,
+  ol {
+    margin: 0 0 1rem;
+    padding-left: 2rem;
+  }
+  ul {
+    list-style: disc;
+  }
+  ol {
+    list-style: decimal;
+  }
+  strong,
+  b {
+    font-weight: bolder;
+  }
+
+  /* Preset 5 link colours */
+  a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 400ms, background-color 400ms;
+  }
+  a:hover,
+  a:focus,
+  a:active {
+    color: var(--color-primary-hover);
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+/* Helix header animations (spFadeIn on load, spFadeInDown when it becomes sticky). */
+@keyframes spFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes spFadeInDown {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -100%, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

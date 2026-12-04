@@ -1,0 +1,41 @@
+import type { Metadata } from "next";
+import { connection } from "next/server";
+import { randomUUID } from "node:crypto";
+import { Suspense } from "react";
+import { ContactForm } from "@/components/forms/ContactForm";
+import { PageTitle } from "@/components/layout/PageTitle";
+import { contactPage } from "@/lib/content/contact";
+import { issueFormToken } from "@/lib/contact/spam";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  alternates: { canonical: "/contact" },
+  openGraph: { title: "Contact", url: "/contact" },
+};
+
+/** Per-request token and idempotency key (spam protection), streamed into the otherwise static page. */
+async function ContactFormWithToken() {
+  await connection();
+  return <ContactForm token={issueFormToken()} initialKey={randomUUID()} />;
+}
+
+/**
+ * Contact page. Reconstructs the working original (/index.php/contact?view=contact&id=1:contact&catid=4):
+ * banner "Contact Us" + breadcrumb, then "Contact", "Contact Form", and the form.
+ */
+export default function ContactPage() {
+  return (
+    <>
+      <PageTitle title={contactPage.bannerTitle} crumbs={contactPage.breadcrumb} />
+      <section className="py-[100px]">
+        <div className="container-bs">
+          <h2>{contactPage.heading}</h2>
+          <h2 className="mt-[1.5rem]">{contactPage.formHeading}</h2>
+          <Suspense fallback={<ContactForm token="" initialKey="" />}>
+            <ContactFormWithToken />
+          </Suspense>
+        </div>
+      </section>
+    </>
+  );
+}
