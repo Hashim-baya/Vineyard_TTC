@@ -101,9 +101,11 @@ export function OffCanvas() {
         </div>
 
         <div className="max-h-[calc(100vh-60px)] overflow-x-hidden overflow-y-auto scroll-smooth p-[25px]">
-          {/* Search (original: Joomla Smart Search module). Submits to the reconstructed site search. */}
+          {/* Search (original: Joomla Smart Search module). Submits to the reconstructed site search.
+              mb-[20px]: on the original the search module is followed by the (omitted) Sign In module, so Helix's
+              ".sp-module:not(:last-child) { margin-bottom: 20px }" applies to it; the spacing is kept. */}
           <div className="mb-4 flex">
-            <Form action="/search" role="search" onSubmit={() => setOpen(false)} className="w-[210px]">
+            <Form action="/search" role="search" onSubmit={() => setOpen(false)} className="mb-[20px] w-[210px]">
               <label htmlFor={`${panelId}-q`} className="visually-hidden">
                 {searchText.label}
               </label>

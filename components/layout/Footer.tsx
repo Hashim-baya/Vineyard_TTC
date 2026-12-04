@@ -29,7 +29,7 @@ export async function Footer() {
               <div className="mb-[30px]">
                 <h3 className={title}>{footer.informationHeading}</h3>
                 <p>
-                  <Image src={logo.src} width={logo.width} height={logo.height} alt="" sizes="(min-width: 992px) 300px, 100vw" className="h-auto w-auto max-w-full" />
+                  <Image src={logo.src} width={logo.width} height={logo.height} alt="" loading="eager" sizes="(min-width: 992px) 300px, 100vw" className="h-auto w-auto max-w-full" />
                 </p>
               </div>
             </div>
