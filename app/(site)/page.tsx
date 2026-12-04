@@ -15,11 +15,14 @@ import { WhatsAppNumber } from "@/components/ui/WhatsAppNumber";
 import { home } from "@/lib/content/home";
 import { whatsappBlock } from "@/lib/content/shared";
 import { images } from "@/lib/images";
+import { contact, site } from "@/lib/site";
+import { isConfigured, socialLinks } from "@/lib/social";
+import { sharedOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: home.title,
   alternates: { canonical: "/" },
-  openGraph: { title: home.title, url: "/" },
+  openGraph: { ...sharedOpenGraph, title: home.title, url: "/" },
 };
 
 const featureIcons = { "comment-medical": faCommentMedical, "user-pen": faUserPen, elementor: faElementor } as const;
@@ -27,11 +30,31 @@ const featureIcons = { "comment-medical": faCommentMedical, "user-pen": faUserPe
 const whyDividerColours = ["rgb(72, 153, 183)", "rgb(149, 21, 219)", "rgb(72, 153, 183)", "rgb(149, 21, 219)"];
 const delays = [100, 300, 500, 700];
 
+/**
+ * schema.org Organization data. Only facts published on the site itself (name, address, logo, phone, email,
+ * configured social profiles); no ratings, credentials or other claims are added.
+ */
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.name,
+  url: site.url,
+  logo: `${site.url}${images.logo.src}`,
+  email: contact.email,
+  telephone: contact.phoneHref.replace("tel:", ""),
+  sameAs: socialLinks.filter(isConfigured).map((s) => s.href),
+};
+
 /** Home: the original SP Page Builder page, section by section (paddings and colours from its inline CSS). */
 export default function HomePage() {
   const { hero, features, whyChooseUs, whoWeAre, whatWeOffer, counters, bookSession } = home;
   return (
     <>
+      <script
+        type="application/ld+json"
+        // "<" is escaped so the JSON can never close the script element.
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd).replace(/</g, "\\u003c") }}
+      />
       {/* Hero slider (section padding 0 0 20px) */}
       <section className="sppb-section pb-[20px]">
         <HeroSlider slides={hero.slides} label="Highlights" />

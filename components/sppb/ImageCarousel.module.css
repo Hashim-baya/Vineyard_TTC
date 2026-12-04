@@ -66,8 +66,8 @@
   display: inline-block;
   width: 12px;
   height: 12px;
-  margin: 0 5px;
-  overflow: hidden;
+  /* 6px (original 5px): 24px between dot centres, so each dot's 24px touch area (WCAG 2.5.8) has room. */
+  margin: 0 6px;
   border-radius: 10px;
   background: #dbdbdb;
   line-height: 12px;
@@ -76,8 +76,17 @@
 .dots button {
   position: absolute;
   inset: 0;
+}
+/* Invisible 24 x 24 touch area centred on the 12px dot. */
+.dots button::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+}
+.dots button {
   padding: 0;
   border: 0;
+  border-radius: inherit;
   background: transparent;
   cursor: pointer;
 }
@@ -85,6 +94,7 @@
   position: absolute;
   inset: 0;
   margin: auto;
+  border-radius: inherit;
   background: #373bff;
   opacity: 0;
 }
@@ -95,6 +105,34 @@
 .dots button:focus-visible {
   outline: 2px solid #373bff;
   outline-offset: 2px;
+}
+
+/* Pause/play control (WCAG 2.2.2): off-screen until it receives keyboard focus, so the original look is kept. */
+.toggle {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 4;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.toggle:not(:focus-visible) {
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
 }
 
 @media (prefers-reduced-motion: reduce) {

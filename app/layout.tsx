@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Montserrat } from "next/font/google";
+import { sharedOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -17,11 +18,7 @@ export const metadata: Metadata = {
   title: { default: "Home", template: "%s" },
   description: site.description,
   robots: { index: true, follow: true },
-  openGraph: {
-    siteName: site.name,
-    locale: site.locale,
-    type: "website",
-  },
+  openGraph: sharedOpenGraph,
   twitter: { card: "summary" },
 };
 

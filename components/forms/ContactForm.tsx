@@ -5,8 +5,7 @@ import { sendContactMessage } from "@/lib/contact/actions";
 import { SystemMessage } from "@/components/ui/SystemMessage";
 import { contactForm, contactPage } from "@/lib/content/contact";
 import { contactFields, contactSchema, type ContactField } from "@/lib/contact/schema";
-import { HONEYPOT_FIELD } from "@/lib/contact/spam";
-import { initialContactState, type ContactFormState } from "@/lib/contact/submit";
+import { HONEYPOT_FIELD, initialContactState, type ContactFormState } from "@/lib/contact/form-state";
 
 type Errors = Partial<Record<ContactField, string>>;
 const f = contactForm.fields;

@@ -9,11 +9,14 @@ import { PersonCard } from "@/components/sppb/PersonCard";
 import { Wow } from "@/components/sppb/Wow";
 import { about } from "@/lib/content/about";
 import { images } from "@/lib/images";
+import { sharedOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: about.title,
+  // Verbatim sentence from the page ("Meet The Team" introduction), so the description is unique to this page.
+  description: about.team.text,
   alternates: { canonical: "/about" },
-  openGraph: { title: about.title, url: "/about" },
+  openGraph: { ...sharedOpenGraph, title: about.title, url: "/about", description: about.team.text },
 };
 
 /**

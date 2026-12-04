@@ -1,23 +1,12 @@
+import "server-only";
 import { contactForm } from "@/lib/content/contact";
+import { HONEYPOT_FIELD, type ContactFormState, type ContactFormValues } from "./form-state";
 import type { Mailer } from "./mailer";
 import type { RateLimiter } from "./rate-limit";
 import { contactFields, contactSchema, type ContactField } from "./schema";
-import { HONEYPOT_FIELD, isHoneypotFilled, verifyFormToken } from "./spam";
+import { isHoneypotFilled, verifyFormToken } from "./spam";
 
-export type ContactFormValues = Partial<Record<Exclude<ContactField, "consent">, string>> & { consent?: boolean };
-
-export type ContactFormState =
-  | { status: "idle" }
-  | { status: "success"; message: string }
-  | {
-      status: "invalid" | "error";
-      message: string | readonly string[];
-      fieldErrors?: Partial<Record<ContactField, string>>;
-      /** Echo of what the visitor typed, so a non-JS re-render does not lose their message. */
-      values: ContactFormValues;
-    };
-
-export const initialContactState: ContactFormState = { status: "idle" };
+export type { ContactFormState, ContactFormValues } from "./form-state";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 

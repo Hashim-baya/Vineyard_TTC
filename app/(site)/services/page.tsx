@@ -11,11 +11,14 @@ import { WhatsAppNumber } from "@/components/ui/WhatsAppNumber";
 import { services } from "@/lib/content/services";
 import { whatsappBlock } from "@/lib/content/shared";
 import { images } from "@/lib/images";
+import { sharedOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: services.title,
+  // Verbatim heading from the page ("What we offer"), so the description is unique to this page.
+  description: services.whatWeOffer.heading,
   alternates: { canonical: "/services" },
-  openGraph: { title: services.title, url: "/services" },
+  openGraph: { ...sharedOpenGraph, title: services.title, url: "/services", description: services.whatWeOffer.heading },
 };
 
 const featureIcons = {

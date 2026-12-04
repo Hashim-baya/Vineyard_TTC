@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 function SearchForm({ q }: { q: string }) {
   return (
     <Form action="/search" role="search" className="mb-4">
-      <h2 className="visually-hidden">{searchText.formHeading}</h2>
+      <h1 className="visually-hidden">{searchText.formHeading}</h1>
       <label htmlFor="search-q" className="mb-1 inline-block">
         {searchText.termsLabel}
       </label>

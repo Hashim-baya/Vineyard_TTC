@@ -1,3 +1,4 @@
+import "server-only";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 
 /**
@@ -8,7 +9,7 @@ import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
  *  3. Rate limit per client IP (see rate-limit.ts).
  */
 
-export const HONEYPOT_FIELD = "website";
+export { HONEYPOT_FIELD } from "./form-state";
 export const MIN_FILL_MS = 3_000;
 export const MAX_TOKEN_AGE_MS = 24 * 60 * 60 * 1000;
 

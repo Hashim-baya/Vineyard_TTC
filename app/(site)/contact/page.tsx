@@ -6,11 +6,12 @@ import { ContactForm } from "@/components/forms/ContactForm";
 import { PageTitle } from "@/components/layout/PageTitle";
 import { contactPage } from "@/lib/content/contact";
 import { issueFormToken } from "@/lib/contact/spam";
+import { sharedOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Contact",
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact", url: "/contact" },
+  openGraph: { ...sharedOpenGraph, title: "Contact", url: "/contact" },
 };
 
 /** Per-request token and idempotency key (spam protection), streamed into the otherwise static page. */

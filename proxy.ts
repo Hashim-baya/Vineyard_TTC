@@ -16,13 +16,22 @@ export function proxy(request: NextRequest) {
 
   const article = /^\/vineyard-insights\/([^/]+)\/?$/.exec(pathname);
   if (article) {
-    if (articleSlugs.has(decodeURIComponent(article[1]))) return NextResponse.next();
+    if (articleSlugs.has(safeDecode(article[1]) ?? "")) return NextResponse.next();
     return NextResponse.rewrite(new URL(NOT_FOUND_PATH, request.url));
   }
 
   const target = legacyRedirect(pathname, search);
   if (!target) return NextResponse.next();
   return NextResponse.redirect(new URL(target, request.url), 301);
+}
+
+/** decodeURIComponent throws on malformed escapes such as "%E0%A4%A"; such a slug is simply unknown (404, not 500). */
+function safeDecode(segment: string): string | null {
+  try {
+    return decodeURIComponent(segment);
+  } catch {
+    return null;
+  }
 }
 
 export const config = {

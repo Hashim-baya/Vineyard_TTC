@@ -10,6 +10,7 @@ import { Icon } from "@/components/ui/Icon";
 import { articles, getArticle, insights } from "@/lib/content/insights";
 import { images } from "@/lib/images";
 import { site } from "@/lib/site";
+import { sharedOpenGraph } from "@/lib/seo";
 
 /** All articles are prerendered at build time. Unknown slugs get a real 404 (see proxy.ts and notFound()). */
 export function generateStaticParams() {
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/vineyard-insights
     title: a.title,
     alternates: { canonical: url },
     openGraph: {
+      ...sharedOpenGraph,
       title: a.title,
       url,
       type: "article",
@@ -45,6 +47,7 @@ export default function ArticlePage({ params }: PageProps<"/vineyard-insights/[s
   return (
     <>
       <PageTitle
+        as="h2"
         title={insights.title}
         breadcrumb={
           <Suspense fallback={<Breadcrumbs crumbs={baseCrumbs} />}>

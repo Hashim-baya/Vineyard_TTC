@@ -8,12 +8,24 @@ export type Crumb = { label: string; href: string | null };
  * Helix Ultimate page-title banner used on inner Joomla pages: #00aeef, padding 30px 0,
  * white 24px heading, and the Joomla breadcrumb ("You are here: Home / …", px-3 py-2, 10px top margin).
  * Pass `crumbs`, or `breadcrumb` for a breadcrumb that is rendered separately (e.g. inside a Suspense boundary).
+ * The title is the page's h1 (the original used an h2, leaving these pages without a level-one heading; the explicit
+ * classes keep it visually identical). Pass `as="h2"` where the page has its own h1, as on an article.
  */
-export function PageTitle({ title, crumbs, breadcrumb }: { title: string; crumbs?: readonly Crumb[]; breadcrumb?: ReactNode }) {
+export function PageTitle({
+  title,
+  crumbs,
+  breadcrumb,
+  as: Heading = "h1",
+}: {
+  title: string;
+  crumbs?: readonly Crumb[];
+  breadcrumb?: ReactNode;
+  as?: "h1" | "h2";
+}) {
   return (
     <section className="bg-primary py-[30px]">
       <div className="container-bs">
-        <h2 className="m-0 p-0 text-[24px] leading-none font-medium text-white">{title}</h2>
+        <Heading className="m-0 p-0 text-[24px] leading-none font-medium text-white">{title}</Heading>
         {breadcrumb ?? (crumbs ? <Breadcrumbs crumbs={crumbs} /> : null)}
       </div>
     </section>

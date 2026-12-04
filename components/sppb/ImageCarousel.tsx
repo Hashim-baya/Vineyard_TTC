@@ -12,14 +12,18 @@ const INTERVAL = 4500; // data-interval
  * SP Page Builder "Image Carousel" (sppb-carousel-extended, layout1) as configured on the Services page:
  * one image per view, autoplay every 4.5s with a 2.5s "ease" slide, endless loop, dots, no arrows, swipe.
  * Heights 500 / 400 / 300px and the 15px gap above 1140px come from the addon's data attributes (CSS module).
- * Autoplay pauses while the carousel has keyboard focus and is off when the user prefers reduced motion.
+ * Autoplay pauses while the pointer is over the carousel or it has keyboard focus, stops for good when the visitor
+ * uses the pause button (WCAG 2.2.2; the button appears on keyboard focus only), and is off with reduced motion.
  */
 export function ImageCarousel({ slides, label }: { slides: readonly SiteImage[]; label: string }) {
   const count = slides.length;
   // Track position: 0 is a clone of the last slide, 1..count the real slides, count + 1 a clone of the first.
   const [pos, setPos] = useState(1);
   const [animate, setAnimate] = useState(true);
-  const [paused, setPaused] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [stopped, setStopped] = useState(false);
+  const paused = focused || hovered || stopped;
   const busy = useRef(false);
   const drag = useRef<number | null>(null);
 
@@ -70,10 +74,12 @@ export function ImageCarousel({ slides, label }: { slides: readonly SiteImage[];
       role="region"
       aria-roledescription="carousel"
       aria-label={label}
-      onFocus={() => setPaused(true)}
+      onFocus={() => setFocused(true)}
       onBlur={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget)) setPaused(false);
+        if (!e.currentTarget.contains(e.relatedTarget)) setFocused(false);
       }}
+      onPointerEnter={(e) => e.pointerType === "mouse" && setHovered(true)}
+      onPointerLeave={() => setHovered(false)}
       onPointerDown={(e) => {
         drag.current = e.clientX;
       }}
@@ -87,6 +93,9 @@ export function ImageCarousel({ slides, label }: { slides: readonly SiteImage[];
         drag.current = null;
       }}
     >
+      <button type="button" className={s.toggle} onClick={() => setStopped((v) => !v)}>
+        {stopped ? "Play carousel" : "Pause carousel"}
+      </button>
       <div className={s.list}>
         <div
           className={s.stage}

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
  */
 export default function NotFound() {
   return (
-    <div
+    <main
       className="flex min-h-screen items-center py-10 text-center text-[16px] leading-6 text-ink"
       style={{ fontFamily: 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif' }}
     >
@@ -29,6 +29,6 @@ export default function NotFound() {
           <Icon icon={faHouse} /> Home Page
         </Link>
       </div>
-    </div>
+    </main>
   );
 }

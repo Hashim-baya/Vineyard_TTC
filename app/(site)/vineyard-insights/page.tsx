@@ -5,11 +5,12 @@ import { ArticleInfo } from "@/components/blog/ArticleInfo";
 import { PageTitle } from "@/components/layout/PageTitle";
 import { articles, insights } from "@/lib/content/insights";
 import { images } from "@/lib/images";
+import { sharedOpenGraph } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: insights.title,
   alternates: { canonical: "/vineyard-insights" },
-  openGraph: { title: insights.title, url: "/vineyard-insights" },
+  openGraph: { ...sharedOpenGraph, title: insights.title, url: "/vineyard-insights" },
 };
 
 /**

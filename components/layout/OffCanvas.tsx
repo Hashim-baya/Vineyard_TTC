@@ -33,16 +33,34 @@ export function OffCanvas() {
   const panelId = useId();
   const toggler = useRef<HTMLButtonElement>(null);
   const closeBtn = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
 
   const close = useCallback(() => {
     setOpen(false);
     toggler.current?.focus({ preventScroll: true });
   }, []);
 
-  // Escape closes; body scroll is locked while open.
+  // Escape closes; Tab stays inside the panel (it is a modal dialog); body scroll is locked while open.
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") return close();
+      if (e.key !== "Tab" || !panel.current) return;
+      const focusable = [...panel.current.querySelectorAll<HTMLElement>("a[href], button, input, [tabindex]:not([tabindex='-1'])")].filter(
+        (el) => !el.hasAttribute("disabled") && el.getClientRects().length > 0,
+      );
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const inside = panel.current.contains(document.activeElement);
+      if (e.shiftKey && (document.activeElement === first || !inside)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && (document.activeElement === last || !inside)) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
     document.addEventListener("keydown", onKey);
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -79,6 +97,7 @@ export function OffCanvas() {
       />
 
       <div
+        ref={panel}
         id={panelId}
         role="dialog"
         aria-modal="true"
@@ -166,9 +185,10 @@ export function OffCanvas() {
                   </a>
                 ) : (
                   // Destination not configured yet (the original linked to "#"): same icon, no navigation.
-                  <a aria-label={`${s.label} (link not yet available)`} className="text-ink opacity-70">
+                  // A span with role="img" (not an <a> without href, on which aria-label is not allowed).
+                  <span role="img" aria-label={`${s.label} (link not yet available)`} className="text-ink opacity-70">
                     <Icon icon={socialIcons[s.network]} />
-                  </a>
+                  </span>
                 )}
               </li>
             ))}
