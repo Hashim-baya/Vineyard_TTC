@@ -24,6 +24,7 @@
 | Contact form | Joomla `com_contact` | Server Action → Resend, with validation, spam protection and duplicate prevention. **Delivery is not yet verified** ([contact-form.md](contact-form.md)) |
 | Very large photographs | 6–16 MB originals served as-is | 2400 px q90 delivery copies (PSNR 44.8–50.3 dB); the originals are preserved in `reference/original-assets/images/` |
 | Unknown URLs | Joomla error page | The same standalone error-page design, with a real 404 status |
+| Award photo (About, Services) and book carousel images | Stretched to fixed boxes (distorted) | Same boxes, filled with `object-fit: cover`, so the images are cropped rather than distorted |
 | SEO | Same description on every page; no canonical tags or sitemap | Original titles and description kept; canonical URLs, Open Graph tags, `sitemap.xml` and `robots.txt` added |
 
 ## Deliberately not reconstructed
@@ -33,7 +34,8 @@
 | "Sign In" icon in the off-canvas menu (Joomla login) | No CMS, so there is nothing to sign in to. `/index.php/component/users/…` redirects to `/` |
 | "Advanced Search" toggle on the search page | Joomla Smart Search filter UI with no equivalent in a static site search |
 | "Uncategorised" contact-category list (breadcrumb target) | An empty Joomla list page. The breadcrumb item keeps its wording and links to `/contact` |
-| Article star rating (interactive voting) | To be decided in Stage 4/5. The original showed "(0)" votes and stored votes in Joomla's database |
+| Article star rating (interactive voting) | Shown as on the original (five empty stars, "(0)") but **read-only**: no rating submission or storage was invented (Stage 4 instruction). The original stored votes in Joomla's database |
+| Social links on the About page doctors' cards | Stage 4 decision (I-11): links that pointed at other people's accounts were removed. Only links that belong to the person are kept (Dr Adeya's LinkedIn); the other icons are not rendered |
 
 ## Wording that is new by design
 

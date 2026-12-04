@@ -69,7 +69,7 @@ All variables are server-only (none starts with `NEXT_PUBLIC_`). Template: [`.en
 
 **Missing variables have the following effects:**
 
-- **No `CONTACT_FORM_SECRET` in production:** the server logs `CONTACT_FORM_SECRET must be set` and the form renders without a token, so every submission fails safely with the failure message.
+- **No `CONTACT_FORM_SECRET` in production:** the server logs `CONTACT_FORM_SECRET must be set` and the form renders without a token, so every submission fails safely with the failure message. Implemented and tested in Stage 4: token verification returns `unconfigured` instead of throwing, and the page no longer crashes during render (it previously raised React error #441 in a production build).
 - **No `RESEND_API_KEY` or `RESEND_FROM_EMAIL`:** the server logs `[contact] send failed: Email is not configured…` and the visitor sees the failure message.
 
 ## Sender domain: what the domain owner must do

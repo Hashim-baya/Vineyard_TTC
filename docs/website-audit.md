@@ -114,7 +114,7 @@ The live form posts to Joomla's `com_contact`. Recipient: the Joomla contact rec
 | --- | --- | --- |
 | Sticky header | all pages | Becomes fixed after scrolling |
 | Off-canvas menu | all pages | Hamburger opens a panel from the right |
-| Hero slider | Home | 2 slides, dots, autoplay |
+| Hero slider | Home | 2 slides, dots. **No autoplay**: the slider is configured with `autoplay=false` (corrected in Stage 4; this table first said it autoplays) |
 | Animated counters | Home | Count up from 0 when scrolled into view |
 | Scroll reveal animations | Home, Services | SP "wow" fade-ins (800 ms) |
 | Accordion | About | Mission / Vision / Values, one open at a time |

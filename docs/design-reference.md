@@ -72,4 +72,4 @@ Single family: **Montserrat**, sans-serif (Google Fonts).
 - **Person cards (About)**: photo, white panel with name (bold) and grey role, then a "Learn More" button below.
 - **Numbered items (Services)**: a blue circle containing "01/02/03" beside a 24 px title.
 - **Scroll-to-top**: grey circle with an angle-up icon at the bottom right.
-- **Animations**: SP "wow" fade-ins (800 ms, 100 ms delay), counter count-up, typing headline, autoplay slider and carousel.
+- **Animations**: SP "wow" fade-ins (800 ms, 100 ms delay), counter count-up, typing headline, the hero slider (no autoplay; `autoplay=false` on the original) and the autoplaying book carousel.

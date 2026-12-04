@@ -1,6 +1,65 @@
 # Testing report
 
-This report records the stages completed so far. The full QA pass (visual comparison against the reference screenshots, responsive, accessibility and performance) is Stage 6.
+This report records the stages completed so far. The full QA pass (responsive, accessibility and performance) is Stage 6.
+
+## Stage 4: visual and interactive reconstruction (4 December 2026)
+
+**Environment:** as below. The reference is the original site in the existing Chrome window and the captures in `reference/`. The original's access protections were not bypassed.
+
+### Stage 4 automated checks
+
+| Check | Result |
+| --- | --- |
+| `npm test` | **124 passed**, 0 failed (6 files). New: no team card links to another person's social accounts; the contact token fails safely when `CONTACT_FORM_SECRET` is missing in production |
+| `npm run typecheck` | Passed, 0 errors |
+| `npx eslint .` | Passed, 0 problems |
+| `npm run build` | **Succeeded**; the article is prerendered; no `instant-shell-url-data` errors |
+
+### Page heights, original vs reconstruction (CSS px, headless Chrome)
+
+| Page | 1440 original / new | 390 original / new |
+| --- | --- | --- |
+| Home | 4612 / 4611 | 7789 / 7789 |
+| About | 2839 / 2840 | 4737 / 4737 |
+| Services | 3266 / 3266 | 5376 / 5376 |
+| Vineyard Insights | 1334 / 1334 | 1506 / 1506 |
+| Article | 2325 / 2325 | 2929 / 2929 |
+| Contact | 1677 / 1677 | 1879 / 1879 |
+
+Element positions were also compared box by box at both widths. The remaining differences are measurement artefacts: shrink-wrapped box widths; breadcrumb items whose boxes include the separator; the live hit counter (the static copy shows 35); and the carousel slide in view when the capture was taken.
+
+### Responsive sweep (production server)
+
+Eight pages (all six pages, a search result and a 404) at 375, 390, 430, 768, 1024, 1366, 1440 and 1920: **no horizontal overflow and no console errors or warnings** (64 of 64 checks).
+
+### Interactions (headless Chrome)
+
+| Component | Result |
+| --- | --- |
+| Hero slider (Home) | Dots switch slides; no autoplay, matching `autoplay=false` on the original |
+| Counters, wow fade-ins | Count up and fade in when scrolled into view; reduced motion is respected |
+| Accordion (About) | One panel open at a time; the open heading closes its panel; the Values panel is 460.6 px tall (461 px on the original) |
+| Bio pop-ups (About) | 760×440 block at the original's position; closes with Esc, the backdrop or ×; focus returns to the button; the page does not scroll behind |
+| Team card hover | Gradient overlay on hover and keyboard focus |
+| Typing heading (Services) | The word animates between 141 px and 2 px wide with the original's timings |
+| Book carousel (Services) | Autoplays every 4.5 s, loops, dots work, swipe works, pauses on focus |
+| Sticky header, off-canvas menu, search | Match the original; search returns results and the menu closes after navigation |
+| Unknown article | 404 |
+| Contact form, production build, no email provider | Empty and invalid submissions show the original Joomla messages. A valid submission shows the **failure** message and keeps the typed text. No false success |
+| Contact page, production, `CONTACT_FORM_SECRET` missing | Previously crashed during render (React #441). Now renders, logs the problem, and every submission fails safely |
+
+### Deliberate differences from the original
+
+- **Images:** the award photo and the carousel images are cropped with `object-fit: cover` instead of stretched.
+- **Search:** returns real results (the original's search is broken). There is no "Advanced Search" toggle.
+- **Off-canvas menu:** Sign In is omitted.
+- **Doctors' cards:** social links that pointed at other people's accounts are removed (decision I-11).
+- **Article rating:** read-only.
+
+### Stage 4: not yet tested
+
+- **Email delivery end to end:** no Resend credentials are configured. See the go-live checklist in [contact-form.md](contact-form.md).
+- **Lighthouse and the full accessibility audit:** Stage 6.
 
 ## Stages 2–3 (4 December 2026)
 
@@ -57,5 +116,5 @@ The server was started with a temporary `CONTACT_FORM_SECRET` and no Resend cred
 | Item | Reason |
 | --- | --- |
 | **Contact form email delivery (end to end)** | No Resend API key or verified sender domain is available. The form must **not** be considered working until the go-live checklist in [contact-form.md](contact-form.md) passes |
-| Visual comparison against the reference screenshots | Stage 4 builds the faithful layouts; Stage 6 compares them |
+| Visual comparison against the reference screenshots | Done in Stage 4 (see above) |
 | Mobile, accessibility and Lighthouse checks | Stage 6 |
