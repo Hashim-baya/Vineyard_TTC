@@ -1,0 +1,29 @@
+{
+ "path": "/sitemap.xml",
+ "status": 404,
+ "finalUrl": "https://www.vineyardttc.co.ke/sitemap.xml",
+ "title": "404 Not Found",
+ "contentType": "text/html",
+ "lang": "",
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
+ },
+ "canonical": null,
+ "headings": [
+  {
+   "tag": "H1",
+   "text": "404"
+  },
+  {
+   "tag": "H2",
+   "text": "Not Found"
+  }
+ ],
+ "links": [],
+ "images": [],
+ "bgImages": [],
+ "forms": [],
+ "iframes": [],
+ "bodyClass": "",
+ "text": "404\nNot Found\n\nThe resource requested could not be found on this server!\n\n\nProudly powered by LiteSpeed Web Server\n\nPlease be advised that LiteSpeed Technologies Inc. is not a web hosting company and, as such, has no control over content found on this site."
+}

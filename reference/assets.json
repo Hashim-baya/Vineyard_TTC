@@ -1,0 +1,425 @@
+{
+ "https://www.vineyardttc.co.ke/media/vendor/awesomplete/css/awesomplete.css?1.1.7": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\media\\vendor\\awesomplete\\css\\awesomplete.css"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.4.1": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\media\\vendor\\joomla-custom-elements\\css\\joomla-alert.min.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/font-awesome-6.min.css?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\font-awesome-6.min.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/font-awesome-v4-shims.css?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\font-awesome-v4-shims.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/animate.min.css?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\animate.min.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/sppagebuilder.css?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\sppagebuilder.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/dynamic-content.css?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\dynamic-content.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/js_slider.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\js_slider.css"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/css/magnific-popup.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\css\\magnific-popup.css"
+ },
+ "https://www.vineyardttc.co.ke/templates/shaper_helixultimate/css/bootstrap.min.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\templates\\shaper_helixultimate\\css\\bootstrap.min.css"
+ },
+ "https://www.vineyardttc.co.ke/plugins/system/helixultimate/assets/css/system-j4.min.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\plugins\\system\\helixultimate\\assets\\css\\system-j4.min.css"
+ },
+ "https://www.vineyardttc.co.ke/media/system/css/joomla-fontawesome.min.css?98b1cc": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\media\\system\\css\\joomla-fontawesome.min.css"
+ },
+ "https://www.vineyardttc.co.ke/templates/shaper_helixultimate/css/template.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\templates\\shaper_helixultimate\\css\\template.css"
+ },
+ "https://www.vineyardttc.co.ke/templates/shaper_helixultimate/css/presets/preset5.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\templates\\shaper_helixultimate\\css\\presets\\preset5.css"
+ },
+ "https://www.vineyardttc.co.ke/images/vineyard-logo.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\vineyard-logo.png"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/08/07/counter_icon1-140x119.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\08\\07\\counter_icon1-140x119.png"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/05/consultation.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\05\\consultation.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/08/07/counter_icon2-100x120.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\08\\07\\counter_icon2-100x120.png"
+ },
+ "https://www.vineyardttc.co.ke/media/system/js/core.min.js?a3d8f8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\system\\js\\core.min.js"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/08/07/counter_icon3-140x119.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\08\\07\\counter_icon3-140x119.png"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/jquery/js/jquery.min.js?3.7.1": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\jquery\\js\\jquery.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/dropdown.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\dropdown.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/modal.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\modal.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/offcanvas.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\offcanvas.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/popover.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\popover.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/scrollspy.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\scrollspy.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/toast.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\toast.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/tab.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\tab.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/system/js/showon.min.js?e51227": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\system\\js\\showon.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/com_finder/js/finder.min.js?755761": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\com_finder\\js\\finder.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/mod_menu/js/menu.min.js?98b1cc": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\mod_menu\\js\\menu.min.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/common.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\common.js"
+ },
+ "https://www.vineyardttc.co.ke/media/system/js/messages.min.js?9a4811": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\system\\js\\messages.min.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/jquery.parallax.js?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\jquery.parallax.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/dynamic-content.js?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\dynamic-content.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/js_slider.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\js_slider.js"
+ },
+ "https://fonts.googleapis.com/css?family=Montserrat:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&subset=cyrillic&display=swap": {
+  "external": true,
+  "type": "stylesheet"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/addons/text_block.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\addons\\text_block.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/jquery.magnific-popup.min.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\jquery.magnific-popup.min.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/addons/image.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\addons\\image.js"
+ },
+ "https://www.vineyardttc.co.ke/media/legacy/js/jquery-noconflict.min.js?504da4": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\legacy\\js\\jquery-noconflict.min.js"
+ },
+ "https://www.vineyardttc.co.ke/templates/shaper_helixultimate/js/inert.min.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\templates\\shaper_helixultimate\\js\\inert.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/alert.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\alert.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/button.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\button.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/collapse.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\collapse.min.js"
+ },
+ "https://www.vineyardttc.co.ke/templates/shaper_helixultimate/js/main.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\templates\\shaper_helixultimate\\js\\main.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/carousel.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\carousel.min.js"
+ },
+ "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2": {
+  "external": true,
+  "type": "font"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/24/medical.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\24\\medical.png"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/08/07/trainer-14.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\08\\07\\trainer-14.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/08/07/trainer-7.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\08\\07\\trainer-7.jpg"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/fontawesome-free/webfonts/fa-brands-400.woff2?v=cbcf42": {
+  "status": 200,
+  "type": "font",
+  "file": "assets\\media\\vendor\\fontawesome-free\\webfonts\\fa-brands-400.woff2"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/08/13/lnr-1.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\08\\13\\lnr-1.jpg"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/fontawesome-free/webfonts/fa-solid-900.woff2?v=4a6591": {
+  "status": 200,
+  "type": "font",
+  "file": "assets\\media\\vendor\\fontawesome-free\\webfonts\\fa-solid-900.woff2"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/fontawesome-free/webfonts/fa-regular-400.woff2?v=896727": {
+  "status": 200,
+  "type": "font",
+  "file": "assets\\media\\vendor\\fontawesome-free\\webfonts\\fa-regular-400.woff2"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/03/lnr-7.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\03\\lnr-7.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/05/consulting2.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\05\\consulting2.jpg"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\awesomplete\\js\\awesomplete.min.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/sppagebuilder.js?22df91a964c1a33e741fe7d3a53f3fec": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\sppagebuilder.js"
+ },
+ "https://www.vineyardttc.co.ke/components/com_sppagebuilder/assets/js/sp_carousel.js": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\components\\com_sppagebuilder\\assets\\js\\sp_carousel.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/dom.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\dom.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/vendor/bootstrap/js/popper.min.js?5.3.8": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\vendor\\bootstrap\\js\\popper.min.js"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/05/book-now.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\05\\book-now.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/treasury.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\treasury.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/treasury3.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\treasury3.png"
+ },
+ "https://www.vineyardttc.co.ke/images/kpc.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\kpc.png"
+ },
+ "https://www.vineyardttc.co.ke/images/KENASA.png": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\KENASA.png"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/10/01/whatsapp-image-2024-09-27-at-11.27.03-am.jpeg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\10\\01\\whatsapp-image-2024-09-27-at-11.27.03-am.jpeg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/26/profile-muga.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\26\\profile-muga.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/05/adeya.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\05\\adeya.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/03/award.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\03\\award.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/04/trainer-9.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\04\\trainer-9.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2025/04/15/whatsapp-image-2025-01-29-at-1.38.07-pm1.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2025\\04\\15\\whatsapp-image-2025-01-29-at-1.38.07-pm1.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/19/book4.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\19\\book4.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/03/book.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\03\\book.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/19/book3.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\19\\book3.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/19/book2.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\19\\book2.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2024/09/04/img_9063.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2024\\09\\04\\img_9063.jpg"
+ },
+ "https://www.vineyardttc.co.ke/images/2021/08/27/blog12.jpg": {
+  "status": 200,
+  "type": "image",
+  "file": "assets\\images\\2021\\08\\27\\blog12.jpg"
+ },
+ "https://www.vineyardttc.co.ke/templates/shaper_helixultimate/css/font-awesome.min.css?98b1cc": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\templates\\shaper_helixultimate\\css\\font-awesome.min.css"
+ },
+ "https://www.vineyardttc.co.ke/plugins/system/helixultimate/assets/css/frontend-edit.css": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\plugins\\system\\helixultimate\\assets\\css\\frontend-edit.css"
+ },
+ "https://www.vineyardttc.co.ke/media/system/js/keepalive.min.js?08e025": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\system\\js\\keepalive.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/system/js/fields/validate.min.js?75ac5d": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\system\\js\\fields\\validate.min.js"
+ },
+ "https://www.vineyardttc.co.ke/media/com_finder/css/finder.min.css?ab077f": {
+  "status": 200,
+  "type": "stylesheet",
+  "file": "assets\\media\\com_finder\\css\\finder.min.css"
+ },
+ "https://www.vineyardttc.co.ke/media/com_contact/js/contacts-list.min.js?f53819": {
+  "status": 200,
+  "type": "script",
+  "file": "assets\\media\\com_contact\\js\\contacts-list.min.js"
+ }
+}

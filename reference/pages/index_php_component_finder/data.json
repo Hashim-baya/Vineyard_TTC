@@ -1,0 +1,278 @@
+{
+ "path": "/index.php/component/finder",
+ "status": 200,
+ "finalUrl": "https://www.vineyardttc.co.ke/index.php/component/finder",
+ "title": "Home",
+ "contentType": "text/html",
+ "lang": "en-gb",
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+  "description": "Vineyard Transformative Training & Counseling is led by experienced professionals specializing in executive support, training, and personal growth.",
+  "generator": "Helix Ultimate - The Most Popular Joomla! Template Framework."
+ },
+ "canonical": null,
+ "headings": [
+  {
+   "tag": "H3",
+   "text": "Information"
+  },
+  {
+   "tag": "H3",
+   "text": "Quick Links"
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "/",
+   "abs": "https://www.vineyardttc.co.ke/",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Vineyard Insights",
+   "href": "/index.php/vineyard-insights",
+   "abs": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+   "target": null
+  },
+  {
+   "text": "Contact Us",
+   "href": "/index.php/contact",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact",
+   "target": null
+  },
+  {
+   "text": "Menu",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php/home2",
+   "abs": "https://www.vineyardttc.co.ke/index.php/home2",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Contact",
+   "href": "/index.php/contact2",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact2",
+   "target": null
+  },
+  {
+   "text": "Close Off-canvas",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": null
+  },
+  {
+   "text": "Sign In",
+   "href": "/index.php/component/users/login?Itemid=101",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/users/login?Itemid=101",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Vineyard Insights",
+   "href": "/index.php/vineyard-insights",
+   "abs": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+   "target": null
+  },
+  {
+   "text": "Contact Us",
+   "href": "/index.php/contact",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact",
+   "target": null
+  },
+  {
+   "text": "+254 706 671 468",
+   "href": "tel:+254706671468",
+   "abs": "tel:+254706671468",
+   "target": null
+  },
+  {
+   "text": "info@vineyardttc.co.ke",
+   "href": "mailto:info@vineyardttc.co.ke",
+   "abs": "mailto:info@vineyardttc.co.ke",
+   "target": null
+  },
+  {
+   "text": "Facebook",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": "_blank"
+  },
+  {
+   "text": "Twitter",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": "_blank"
+  },
+  {
+   "text": "Youtube",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": "_blank"
+  },
+  {
+   "text": "Linkedin",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": "_blank"
+  },
+  {
+   "text": "Instagram",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": "_blank"
+  },
+  {
+   "text": "Scroll to top",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/finder#",
+   "target": null
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.vineyardttc.co.ke/images/vineyard-logo.png",
+   "alt": "Vineyard Transformative Training & Counseling",
+   "w": 502,
+   "h": 208,
+   "rw": 210,
+   "rh": 87
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/vineyard-logo.png",
+   "alt": "",
+   "w": 1004,
+   "h": 416,
+   "rw": 300,
+   "rh": 124
+  }
+ ],
+ "bgImages": [],
+ "forms": [
+  {
+   "action": "https://www.vineyardttc.co.ke/index.php/component/finder/search?Itemid=101",
+   "method": "get",
+   "id": "",
+   "cls": "js-finder-searchform",
+   "fields": [
+    {
+     "tag": "INPUT",
+     "type": "hidden",
+     "name": "Itemid",
+     "id": "",
+     "required": false,
+     "placeholder": "",
+     "label": null,
+     "value": null
+    },
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "q",
+     "id": "q",
+     "required": false,
+     "placeholder": "",
+     "label": "Search Terms:",
+     "value": ""
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "name": "",
+     "id": "",
+     "label": null,
+     "value": ""
+    },
+    {
+     "tag": "BUTTON",
+     "type": "button",
+     "name": "",
+     "id": "",
+     "label": null,
+     "value": ""
+    }
+   ]
+  },
+  {
+   "action": "https://www.vineyardttc.co.ke/index.php/component/finder/search?Itemid=101",
+   "method": "get",
+   "id": "",
+   "cls": "mod-finder js-finder-searchform form-search",
+   "fields": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "q",
+     "id": "mod-finder-searchword-canvas",
+     "required": false,
+     "placeholder": "Search …",
+     "label": "Search",
+     "value": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "hidden",
+     "name": "Itemid",
+     "id": "",
+     "required": false,
+     "placeholder": "",
+     "label": null,
+     "value": null
+    }
+   ]
+  }
+ ],
+ "iframes": [],
+ "bodyClass": "site helix-ultimate hu com_finder com-finder view-search layout-default task-none itemid-0 en-gb ltr sticky-header layout-fluid offcanvas-init offcanvs-position-right",
+ "text": "HomeAboutServicesVineyard InsightsContact Us\nSearch Form\nSearch Terms:\n Search\n Advanced Search\nInformation\n\nQuick Links\nHome\nAbout\nServices\nContact\n© 2026 Vineyard Transformative Training & Counseling.\nSearch\nHome\nAbout\nServices\nVineyard Insights\nContact Us\n +254 706 671 468 info@vineyardttc.co.ke"
+}

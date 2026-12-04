@@ -1,0 +1,135 @@
+[
+ {
+  "path": "/",
+  "slug": "root",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/",
+  "title": "Home"
+ },
+ {
+  "path": "/index.php",
+  "slug": "index_php",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php",
+  "title": "Home"
+ },
+ {
+  "path": "/index.php/about",
+  "slug": "index_php_about",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/about",
+  "title": "About"
+ },
+ {
+  "path": "/index.php/services",
+  "slug": "index_php_services",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/services",
+  "title": "Services"
+ },
+ {
+  "path": "/index.php/vineyard-insights",
+  "slug": "index_php_vineyard_insights",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+  "title": "Vineyard Insights"
+ },
+ {
+  "path": "/index.php/contact",
+  "slug": "index_php_contact",
+  "status": 403,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/contact",
+  "title": "Contact Us"
+ },
+ {
+  "path": "/index.php/home2",
+  "slug": "index_php_home2",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/home2",
+  "title": "Home"
+ },
+ {
+  "path": "/index.php/contact2",
+  "slug": "index_php_contact2",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/contact2",
+  "title": "Contact"
+ },
+ {
+  "path": "/index.php/contact?view=contact&id=1:contact&catid=4",
+  "slug": "index_php_contact_view_contact_id_1_contact_catid_4",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/contact?view=contact&id=1:contact&catid=4",
+  "title": "Contact"
+ },
+ {
+  "path": "/robots.txt",
+  "slug": "robots_txt",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/robots.txt",
+  "title": ""
+ },
+ {
+  "path": "/sitemap.xml",
+  "slug": "sitemap_xml",
+  "status": 404,
+  "finalUrl": "https://www.vineyardttc.co.ke/sitemap.xml",
+  "title": "404 Not Found"
+ },
+ {
+  "path": "/index.php?option=com_content&view=featured&format=feed&type=rss",
+  "slug": "index_php_option_com_content_view_featured_format_feed_type_rss",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php?option=com_content&view=featured&format=feed&type=rss",
+  "title": ""
+ },
+ {
+  "path": "/index.php/component/search",
+  "slug": "index_php_component_search",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/component/search",
+  "title": "Home"
+ },
+ {
+  "path": "/index.php/component/finder",
+  "slug": "index_php_component_finder",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/component/finder",
+  "title": "Home"
+ },
+ {
+  "path": "/index.php/vineyard-insights/the-making-of-a-legacy-first-steps-in-the-trump-era",
+  "slug": "index_php_vineyard_insights_the_making_of_a_legacy_first_steps_in_the_trump_era",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/vineyard-insights/the-making-of-a-legacy-first-steps-in-the-trump-era",
+  "title": "The Making of a Legacy: First Steps in the Trump Era"
+ },
+ {
+  "path": "/index.php/contact?view=form&layout=edit",
+  "slug": "index_php_contact_view_form_layout_edit",
+  "status": 403,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/contact?view=form&layout=edit",
+  "title": "Contact Us"
+ },
+ {
+  "path": "/index.php/contact?view=category&id=4",
+  "slug": "index_php_contact_view_category_id_4",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/contact?view=category&id=4",
+  "title": "Contact Us"
+ },
+ {
+  "path": "/index.php/component/content/featured?Itemid=101&lt;/link&gt;",
+  "slug": "index_php_component_content_featured_Itemid_101_lt_link_gt_",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/component/content/featured?Itemid=101&lt;/link&gt;",
+  "title": "Home"
+ },
+ {
+  "path": "/index.php/component/content/featured?format=feed&amp;type=rss&amp;Itemid=101",
+  "slug": "index_php_component_content_featured_format_feed_amp_type_rss_amp_Itemid_101",
+  "status": 200,
+  "finalUrl": "https://www.vineyardttc.co.ke/index.php/component/content/featured?format=feed&amp;type=rss&amp;Itemid=101",
+  "title": ""
+ }
+]

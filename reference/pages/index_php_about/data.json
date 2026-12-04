@@ -1,0 +1,408 @@
+{
+ "path": "/index.php/about",
+ "status": 200,
+ "finalUrl": "https://www.vineyardttc.co.ke/index.php/about",
+ "title": "About",
+ "contentType": "text/html",
+ "lang": "en-gb",
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+  "robots": "index, follow",
+  "description": "Vineyard Transformative Training & Counseling is led by experienced professionals specializing in executive support, training, and personal growth.",
+  "generator": "Helix Ultimate - The Most Popular Joomla! Template Framework.",
+  "article:author": "",
+  "article:published_time": "2018-02-22 09:31:20",
+  "article:modified_time": "2024-10-01 12:39:54",
+  "og:locale": "en_GB",
+  "og:title": "About",
+  "og:type": "website",
+  "og:url": "https://www.vineyardttc.co.ke/index.php/about",
+  "og:site_name": "Vineyard Transformative Training & Counseling",
+  "twitter:card": "summary",
+  "twitter:title": "About",
+  "twitter:site": "@Vineyard Transformative Training & Counseling"
+ },
+ "canonical": null,
+ "headings": [
+  {
+   "tag": "H2",
+   "text": "About"
+  },
+  {
+   "tag": "H6",
+   "text": "WHO WE ARE"
+  },
+  {
+   "tag": "H2",
+   "text": "We are a successful, experienced and knowledgeable professionals with wealthy experience in providing and streamlining executive level administrative support."
+  },
+  {
+   "tag": "H3",
+   "text": "Meet The Team"
+  },
+  {
+   "tag": "H3",
+   "text": "Our Clients"
+  },
+  {
+   "tag": "H3",
+   "text": "Information"
+  },
+  {
+   "tag": "H3",
+   "text": "Quick Links"
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "/",
+   "abs": "https://www.vineyardttc.co.ke/",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Vineyard Insights",
+   "href": "/index.php/vineyard-insights",
+   "abs": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+   "target": null
+  },
+  {
+   "text": "Contact Us",
+   "href": "/index.php/contact",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact",
+   "target": null
+  },
+  {
+   "text": "Menu",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "Facebook",
+   "href": "https://www.facebook.com/daisy.muga.35",
+   "abs": "https://www.facebook.com/daisy.muga.35",
+   "target": "_blank"
+  },
+  {
+   "text": "Twitter",
+   "href": "https://twitter.com/daisymuga",
+   "abs": "https://twitter.com/daisymuga",
+   "target": "_blank"
+  },
+  {
+   "text": "LinkedIn",
+   "href": "https://www.linkedin.com/in/daisy-muga-1719795a/",
+   "abs": "https://www.linkedin.com/in/daisy-muga-1719795a/",
+   "target": "_blank"
+  },
+  {
+   "text": "Learn More",
+   "href": "#sppb-modal-41383c33-9bfd-4802-8b2d-0005dbaaa99f",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#sppb-modal-41383c33-9bfd-4802-8b2d-0005dbaaa99f",
+   "target": null
+  },
+  {
+   "text": "Facebook",
+   "href": "https://www.facebook.com/daisy.muga.35",
+   "abs": "https://www.facebook.com/daisy.muga.35",
+   "target": "_blank"
+  },
+  {
+   "text": "Twitter",
+   "href": "https://twitter.com/daisymuga",
+   "abs": "https://twitter.com/daisymuga",
+   "target": "_blank"
+  },
+  {
+   "text": "LinkedIn",
+   "href": "https://www.linkedin.com/in/favours-adeya-60a800184",
+   "abs": "https://www.linkedin.com/in/favours-adeya-60a800184",
+   "target": "_blank"
+  },
+  {
+   "text": "Learn More",
+   "href": "#sppb-modal-7cf50788-7a9b-493a-b868-f95b0977bc92",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#sppb-modal-7cf50788-7a9b-493a-b868-f95b0977bc92",
+   "target": null
+  },
+  {
+   "text": "Facebook",
+   "href": "https://www.facebook.com/daisy.muga.35",
+   "abs": "https://www.facebook.com/daisy.muga.35",
+   "target": "_blank"
+  },
+  {
+   "text": "Twitter",
+   "href": "https://twitter.com/daisymuga",
+   "abs": "https://twitter.com/daisymuga",
+   "target": "_blank"
+  },
+  {
+   "text": "LinkedIn",
+   "href": "https://www.linkedin.com/in/favours-adeya-60a800184",
+   "abs": "https://www.linkedin.com/in/favours-adeya-60a800184",
+   "target": "_blank"
+  },
+  {
+   "text": "Learn More",
+   "href": "#sppb-modal-711186ab-1d23-4bd3-b324-12248d9b26a9",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#sppb-modal-711186ab-1d23-4bd3-b324-12248d9b26a9",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php/home2",
+   "abs": "https://www.vineyardttc.co.ke/index.php/home2",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Contact",
+   "href": "/index.php/contact2",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact2",
+   "target": null
+  },
+  {
+   "text": "Close Off-canvas",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": null
+  },
+  {
+   "text": "Sign In",
+   "href": "/index.php/component/users/login?Itemid=101",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/users/login?Itemid=101",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Vineyard Insights",
+   "href": "/index.php/vineyard-insights",
+   "abs": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+   "target": null
+  },
+  {
+   "text": "Contact Us",
+   "href": "/index.php/contact",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact",
+   "target": null
+  },
+  {
+   "text": "+254 706 671 468",
+   "href": "tel:+254706671468",
+   "abs": "tel:+254706671468",
+   "target": null
+  },
+  {
+   "text": "info@vineyardttc.co.ke",
+   "href": "mailto:info@vineyardttc.co.ke",
+   "abs": "mailto:info@vineyardttc.co.ke",
+   "target": null
+  },
+  {
+   "text": "Facebook",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": "_blank"
+  },
+  {
+   "text": "Twitter",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": "_blank"
+  },
+  {
+   "text": "Youtube",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": "_blank"
+  },
+  {
+   "text": "Linkedin",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": "_blank"
+  },
+  {
+   "text": "Instagram",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": "_blank"
+  },
+  {
+   "text": "Scroll to top",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about#",
+   "target": null
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.vineyardttc.co.ke/images/vineyard-logo.png",
+   "alt": "Vineyard Transformative Training & Counseling",
+   "w": 502,
+   "h": 208,
+   "rw": 210,
+   "rh": 87
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/03/award.jpg",
+   "alt": "Image",
+   "w": 6000,
+   "h": 4000,
+   "rw": 630,
+   "rh": 420
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/26/profile-muga.jpg",
+   "alt": "Susan Daisy Anyango Muga",
+   "w": 553,
+   "h": 658,
+   "rw": 410,
+   "rh": 488
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/05/adeya.jpg",
+   "alt": "Dr Favours Adeya, MBChB",
+   "w": 553,
+   "h": 658,
+   "rw": 410,
+   "rh": 488
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/10/01/whatsapp-image-2024-09-27-at-11.27.03-am.jpeg",
+   "alt": "Dr Saida Salim",
+   "w": 1034,
+   "h": 1336,
+   "rw": 410,
+   "rh": 530
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/treasury.jpg",
+   "alt": "Client 1",
+   "w": 347,
+   "h": 90,
+   "rw": 300,
+   "rh": 78
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/kpc.png",
+   "alt": "Client 1",
+   "w": 347,
+   "h": 90,
+   "rw": 300,
+   "rh": 78
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/treasury3.png",
+   "alt": "Client 1",
+   "w": 347,
+   "h": 90,
+   "rw": 300,
+   "rh": 78
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/KENASA.png",
+   "alt": "Client 1",
+   "w": 347,
+   "h": 90,
+   "rw": 300,
+   "rh": 78
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/vineyard-logo.png",
+   "alt": "",
+   "w": 1004,
+   "h": 416,
+   "rw": 300,
+   "rh": 124
+  }
+ ],
+ "bgImages": [],
+ "forms": [
+  {
+   "action": "https://www.vineyardttc.co.ke/index.php/component/finder/search?Itemid=101",
+   "method": "get",
+   "id": "",
+   "cls": "mod-finder js-finder-searchform form-search",
+   "fields": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "q",
+     "id": "mod-finder-searchword-canvas",
+     "required": false,
+     "placeholder": "Search …",
+     "label": "Search",
+     "value": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "hidden",
+     "name": "Itemid",
+     "id": "",
+     "required": false,
+     "placeholder": "",
+     "label": null,
+     "value": null
+    }
+   ]
+  }
+ ],
+ "iframes": [],
+ "bodyClass": "site helix-ultimate hu com_sppagebuilder com-sppagebuilder view-page layout-default task-none itemid-107 en-gb ltr sticky-header layout-fluid offcanvas-init offcanvs-position-right",
+ "text": "HomeAboutServicesVineyard InsightsContact Us\nAbout\nYou are here:  \nHome\nAbout\nWHO WE ARE\nWe are a successful, experienced and knowledgeable professionals with wealthy experience in providing and streamlining executive level administrative support.\n\nWe have proven track records of managing multiple tasks simultaneously, accurately and efficiently. We are highly organized in prioritizing tasks effectively. We are reliable and committed team players, with excellent communication and interpersonal skills. We double up as Counselling Psychologists with several years of experience specializing in advocacy and behavioural interventions to promote positive change and improve overall well-being as service to humanity. We offer group facilitations, professional trainings and multidisciplinary collaborations. We are committed to fostering your personal growth and resiliency. We are equipped and adept to establish trusted relationships and empower clients to achieve meaningful outcomes.\n\nPAYA 2019 Award Winner\n\nOur Mission\n\nEffortless energies to inspire humans by loving, caring and showing mercy\n\nOur Vision\nOur Values\nMeet The Team\n\nWe are a team of experts, 3 Counselling Psychologists, 2 Medical Practioners and 2 Professional Secretaries that make a complete team to meet your need.\n\nSusan Daisy Anyango Muga\nProfessional Secretary/Counsellor\nLearn More\nDr Favours Adeya, MBChB\nMedical Practioner\nLearn More\nDr Saida Salim\nMedical Practitioner\nLearn More\nOur Clients\nInformation\n\nQuick Links\nHome\nAbout\nServices\nContact\n© 2026 Vineyard Transformative Training & Counseling.\nSearch\nHome\nAbout\nServices\nVineyard Insights\nContact Us\n +254 706 671 468 info@vineyardttc.co.ke"
+}

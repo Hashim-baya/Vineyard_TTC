@@ -1,0 +1,20 @@
+{
+ "path": "/index.php?option=com_content&view=featured&format=feed&type=rss",
+ "status": 200,
+ "finalUrl": "https://www.vineyardttc.co.ke/index.php?option=com_content&view=featured&format=feed&type=rss",
+ "title": "",
+ "contentType": "text/plain",
+ "lang": "",
+ "meta": {
+  "color-scheme": "light dark"
+ },
+ "canonical": null,
+ "headings": [],
+ "links": [],
+ "images": [],
+ "bgImages": [],
+ "forms": [],
+ "iframes": [],
+ "bodyClass": "",
+ "text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!-- generator=\"Joomla! - Open Source Content Management\" -->\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\">\n\t<channel>\n\t\t<title>Home</title>\n\t\t<description><![CDATA[Vineyard Transformative Training & Counseling is led by experienced professionals specializing in executive support, training, and personal growth.]]></description>\n\t\t<link>https://www.vineyardttc.co.ke/index.php/component/content/featured?Itemid=101</link>\n\t\t<lastBuildDate>Fri, 04 Dec 2026 07:32:12 +0000</lastBuildDate>\n\t\t<generator>Joomla! - Open Source Content Management</generator>\n\t\t<atom:link rel=\"self\" type=\"application/rss+xml\" href=\"https://www.vineyardttc.co.ke/index.php/component/content/featured?format=feed&amp;type=rss&amp;Itemid=101\"/>\n\t\t<language>en-gb</language>\n\t</channel>\n</rss>\n"
+}

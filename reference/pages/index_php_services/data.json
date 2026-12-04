@@ -1,0 +1,388 @@
+{
+ "path": "/index.php/services",
+ "status": 200,
+ "finalUrl": "https://www.vineyardttc.co.ke/index.php/services",
+ "title": "Services",
+ "contentType": "text/html",
+ "lang": "en-gb",
+ "meta": {
+  "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+  "robots": "index, follow",
+  "description": "Vineyard Transformative Training & Counseling is led by experienced professionals specializing in executive support, training, and personal growth.",
+  "generator": "Helix Ultimate - The Most Popular Joomla! Template Framework.",
+  "article:author": "",
+  "article:published_time": "2018-02-22 09:31:20",
+  "article:modified_time": "2025-04-15 06:15:56",
+  "og:locale": "en_GB",
+  "og:title": "Services",
+  "og:type": "website",
+  "og:url": "https://www.vineyardttc.co.ke/index.php/services",
+  "og:site_name": "Vineyard Transformative Training & Counseling",
+  "twitter:card": "summary",
+  "twitter:title": "Services",
+  "twitter:site": "@Vineyard Transformative Training & Counseling"
+ },
+ "canonical": null,
+ "headings": [
+  {
+   "tag": "H2",
+   "text": "Our Services"
+  },
+  {
+   "tag": "H6",
+   "text": "WHAT WE OFFER"
+  },
+  {
+   "tag": "H2",
+   "text": "Experience Unmatched Privacy, Dependable Competence, and Expert Solutions Tailored to Your Needs."
+  },
+  {
+   "tag": "H3",
+   "text": "Training Consultancy"
+  },
+  {
+   "tag": "H3",
+   "text": "Coaching & Mentoring"
+  },
+  {
+   "tag": "H3",
+   "text": "Counselling Services"
+  },
+  {
+   "tag": "H3",
+   "text": "Public Speaking"
+  },
+  {
+   "tag": "H6",
+   "text": "OUR KEY FOCUS AREA"
+  },
+  {
+   "tag": "H2",
+   "text": "Experience Unmatched Privacy, Dependable Competence, and Expert Solutions Tailored to Your Needs."
+  },
+  {
+   "tag": "H3",
+   "text": "Psychological Counselling"
+  },
+  {
+   "tag": "H3",
+   "text": "Training Consultancy"
+  },
+  {
+   "tag": "H3",
+   "text": "Mentor and Coach"
+  },
+  {
+   "tag": "H3",
+   "text": "Grab yourself a COPY of these inspiring publications."
+  },
+  {
+   "tag": "H1",
+   "text": "Just WhatsApp to us:"
+  },
+  {
+   "tag": "H1",
+   "text": "+254 706 671 468."
+  },
+  {
+   "tag": "H3",
+   "text": "Information"
+  },
+  {
+   "tag": "H3",
+   "text": "Quick Links"
+  }
+ ],
+ "links": [
+  {
+   "text": "",
+   "href": "/",
+   "abs": "https://www.vineyardttc.co.ke/",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Vineyard Insights",
+   "href": "/index.php/vineyard-insights",
+   "abs": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+   "target": null
+  },
+  {
+   "text": "Contact Us",
+   "href": "/index.php/contact",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact",
+   "target": null
+  },
+  {
+   "text": "Menu",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php/home2",
+   "abs": "https://www.vineyardttc.co.ke/index.php/home2",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Contact",
+   "href": "/index.php/contact2",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact2",
+   "target": null
+  },
+  {
+   "text": "Close Off-canvas",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": null
+  },
+  {
+   "text": "Sign In",
+   "href": "/index.php/component/users/login?Itemid=101",
+   "abs": "https://www.vineyardttc.co.ke/index.php/component/users/login?Itemid=101",
+   "target": null
+  },
+  {
+   "text": "Home",
+   "href": "/index.php",
+   "abs": "https://www.vineyardttc.co.ke/index.php",
+   "target": null
+  },
+  {
+   "text": "About",
+   "href": "/index.php/about",
+   "abs": "https://www.vineyardttc.co.ke/index.php/about",
+   "target": null
+  },
+  {
+   "text": "Services",
+   "href": "/index.php/services",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services",
+   "target": null
+  },
+  {
+   "text": "Vineyard Insights",
+   "href": "/index.php/vineyard-insights",
+   "abs": "https://www.vineyardttc.co.ke/index.php/vineyard-insights",
+   "target": null
+  },
+  {
+   "text": "Contact Us",
+   "href": "/index.php/contact",
+   "abs": "https://www.vineyardttc.co.ke/index.php/contact",
+   "target": null
+  },
+  {
+   "text": "+254 706 671 468",
+   "href": "tel:+254706671468",
+   "abs": "tel:+254706671468",
+   "target": null
+  },
+  {
+   "text": "info@vineyardttc.co.ke",
+   "href": "mailto:info@vineyardttc.co.ke",
+   "abs": "mailto:info@vineyardttc.co.ke",
+   "target": null
+  },
+  {
+   "text": "Facebook",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": "_blank"
+  },
+  {
+   "text": "Twitter",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": "_blank"
+  },
+  {
+   "text": "Youtube",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": "_blank"
+  },
+  {
+   "text": "Linkedin",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": "_blank"
+  },
+  {
+   "text": "Instagram",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": "_blank"
+  },
+  {
+   "text": "Scroll to top",
+   "href": "#",
+   "abs": "https://www.vineyardttc.co.ke/index.php/services#",
+   "target": null
+  }
+ ],
+ "images": [
+  {
+   "src": "https://www.vineyardttc.co.ke/images/vineyard-logo.png",
+   "alt": "Vineyard Transformative Training & Counseling",
+   "w": 502,
+   "h": 208,
+   "rw": 210,
+   "rh": 87
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/04/img_9063.jpg",
+   "alt": "Image",
+   "w": 4000,
+   "h": 6000,
+   "rw": 400,
+   "rh": 600
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2025/04/15/whatsapp-image-2025-01-29-at-1.38.07-pm1.jpg",
+   "alt": "Image",
+   "w": 1600,
+   "h": 1200,
+   "rw": 630,
+   "rh": 473
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/19/book3.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/19/book2.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/03/book.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/19/book4.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/19/book3.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/19/book2.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/03/book.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/2024/09/19/book4.jpg",
+   "alt": "",
+   "w": 3824,
+   "h": 4000,
+   "rw": 630,
+   "rh": 500
+  },
+  {
+   "src": "https://www.vineyardttc.co.ke/images/vineyard-logo.png",
+   "alt": "",
+   "w": 1004,
+   "h": 416,
+   "rw": 300,
+   "rh": 124
+  }
+ ],
+ "bgImages": [
+  "url(\"https://www.vineyardttc.co.ke/images/2024/09/04/trainer-9.jpg\")"
+ ],
+ "forms": [
+  {
+   "action": "https://www.vineyardttc.co.ke/index.php/component/finder/search?Itemid=101",
+   "method": "get",
+   "id": "",
+   "cls": "mod-finder js-finder-searchform form-search",
+   "fields": [
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "q",
+     "id": "mod-finder-searchword-canvas",
+     "required": false,
+     "placeholder": "Search …",
+     "label": "Search",
+     "value": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "hidden",
+     "name": "Itemid",
+     "id": "",
+     "required": false,
+     "placeholder": "",
+     "label": null,
+     "value": null
+    }
+   ]
+  }
+ ],
+ "iframes": [],
+ "bodyClass": "site helix-ultimate hu com_sppagebuilder com-sppagebuilder view-page layout-default task-none itemid-114 en-gb ltr sticky-header layout-fluid offcanvas-init offcanvs-position-right",
+ "text": "HomeAboutServicesVineyard InsightsContact Us\nOur Services\nWHAT WE OFFER\nExperience Unmatched Privacy, Dependable Competence, and Expert Solutions Tailored to Your Needs.\nTraining Consultancy\n\nWe offer corporate trainings to administrative and secretarial staff in both public and private organizations.\n\nCoaching & Mentoring\n\nEncounter a one on one with Daisy Muga’s Five-in-one mentorship and coaching program classics on the Nuggets of Life Show on Garden Tv every Saturday at 5.30P.M.: -\n1.The Girl.\n2.The Wife.\n3.The Mum.\n4.The Secretary.\n5.The Counsellor\n\nCounselling Services\n\nWe offer Psychological and Christian Counselling separately – visit our therapy room and we will help you through the counselling process as per your need.\n\nPublic Speaking\n\nWe speak to audiences across board: - Schools, Churches and group settings tailored for you.\n\nOUR KEY FOCUS AREA\nExperience Unmatched Privacy, Dependable Competence, and Expert Solutions Tailored to Your Needs.\n01\nPsychological Counselling\n\nOur approach is unconditional positive regard to all our clientele and the world. We use comprehensive socially conscious and thoughtful exercises to assist our clients enhance their comfort, avoid and reduce anguish and disturbance, settle dilemmas and grow their capacity of purpose for healthy living. Through talk therapy and our knowledge of expertise, we focuse on healthy characteristics and energies of our clientele, to configure their encounters and apprehensions on the function of occupation and labour in their existence. With the asset-based approach we help our clientele counter and improve psychological, physical and social dilemmas.\n\nAs counselling psychologists, we offer services to individuals of all ages and cultural backgrounds in groups, workplace, organizational, institutional, and community settings. We help our clients address disturbing issues and ameliorate their personal and interpersonal operations.\n\n02\nTraining Consultancy\nAs secretarial and administrative experts we bring our wealth of experience and professionalism on board to help you become better and your organization to be on the top as we instil professional skills and etiquette in you.\n03\nMentor and Coach\nYou will benefit more from our coaches as they share their general advice gathered from their knowledge and training gathered over their years in public and private service as professionals. You will be re-focused on growing your set skills and get to know where you need to improve. Our mentors are ready to share their personal experiences to help you develop and learn.\n\nGET A COPY\n\nGrab yourself a\nCOPY\nof these inspiring publications.\nJust WhatsApp to us:\n+254 706 671 468.\nInformation\n\nQuick Links\nHome\nAbout\nServices\nContact\n© 2026 Vineyard Transformative Training & Counseling.\nSearch\nHome\nAbout\nServices\nVineyard Insights\nContact Us\n +254 706 671 468 info@vineyardttc.co.ke"
+}
