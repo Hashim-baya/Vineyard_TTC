@@ -1,8 +1,16 @@
+import { faBookOpenReader, faBullhorn, faChalkboardUser, faCommentMedical } from "@fortawesome/free-solid-svg-icons";
 import type { Metadata } from "next";
+import Image from "next/image";
 import { RichText } from "@/components/sections/RichText";
+import { AnimatedHeading } from "@/components/sppb/AnimatedHeading";
+import { Divider } from "@/components/sppb/Divider";
+import { ImageCarousel } from "@/components/sppb/ImageCarousel";
+import { Wow } from "@/components/sppb/Wow";
+import { Icon } from "@/components/ui/Icon";
 import { WhatsAppNumber } from "@/components/ui/WhatsAppNumber";
 import { services } from "@/lib/content/services";
 import { whatsappBlock } from "@/lib/content/shared";
+import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: services.title,
@@ -10,50 +18,168 @@ export const metadata: Metadata = {
   openGraph: { title: services.title, url: "/services" },
 };
 
-/**
- * Services. Stage 3: all original content in original order.
- * Stage 4 adds the faithful layout: image hero, icon grid, numbered focus areas, typing headline, book carousel.
- */
-export default function ServicesPage() {
-  const g = services.getACopy;
+const featureIcons = {
+  "chalkboard-user": faChalkboardUser,
+  "book-open-reader": faBookOpenReader,
+  "comment-medical": faCommentMedical,
+  bullhorn: faBullhorn,
+} as const;
+/** Scroll-reveal delays of the four feature boxes (left column top/bottom, right column top/bottom). */
+const featureDelays = [500, 900, 700, 1100];
+
+/** Numbered circle + heading + text ("Block Number" addon, number 50px circle #4EABCA with a 3px white border). */
+function BlockNumber({ number, title, children }: { number: string; title: string; children: React.ReactNode }) {
   return (
-    <div className="container-bs py-[60px]">
-      <h2>{services.hero.heading}</h2>
-      <section className="mb-8">
-        <p>{services.whatWeOffer.kicker}</p>
-        <h2>{services.whatWeOffer.heading}</h2>
-        {services.whatWeOffer.items.map((i) => (
-          <div key={i.title}>
-            <h3>{i.title}</h3>
-            <p>
-              <RichText value={i.text} />
-            </p>
-          </div>
-        ))}
-      </section>
-      <section className="mb-8">
-        <p>{services.keyFocus.kicker}</p>
-        <h2>{services.keyFocus.heading}</h2>
-        {services.keyFocus.items.map((i) => (
-          <div key={i.number}>
-            <span>{i.number}</span>
-            <h3>{i.title}</h3>
-            {i.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </div>
-        ))}
-      </section>
-      <section>
-        <p>{g.kicker}</p>
-        <h2>
-          {g.headingBefore} {g.animatedWords[0]} {g.headingAfter}
-        </h2>
-        <h2>{whatsappBlock.lead}</h2>
-        <h2>
-          <WhatsAppNumber />
-        </h2>
-      </section>
+    <div className="overflow-hidden">
+      <div className="float-left mr-[15px]">
+        <span className="flex h-[50px] w-[50px] items-center justify-center rounded-[100px] border-[3px] border-solid border-white bg-[#4eabca] text-center leading-[50px] text-white">
+          {number}
+        </span>
+      </div>
+      <div className="overflow-hidden">
+        <h3 className="mt-0 mb-[5px]">{title}</h3>
+        <div>{children}</div>
+      </div>
     </div>
+  );
+}
+
+/** Services: the original SP Page Builder page, section by section (paddings and colours from its inline CSS). */
+export default function ServicesPage() {
+  const { hero, whatWeOffer, keyFocus, getACopy } = services;
+  const heroImage = images[hero.image];
+  const award = images[whatWeOffer.image];
+  const training = images[keyFocus.image];
+  const [first, ...rest] = keyFocus.items;
+  const columns = [whatWeOffer.items.slice(0, 2), whatWeOffer.items.slice(2, 4)];
+
+  return (
+    <>
+      {/* Hero: background photo (cover, centred) with a 50% black overlay (padding 100px 0) */}
+      <section className="sppb-section overflow-hidden py-[100px]">
+        <Image src={heroImage.src} alt="" fill priority sizes="100vw" className="object-cover object-center" />
+        <div className="sppb-row-overlay bg-black/50" />
+        <div className="container-bs text-center">
+          <h2 className="m-0 inline-block align-top text-white">{hero.heading}</h2>
+        </div>
+      </section>
+
+      {/* What we offer (background #F9F9F9, padding 70px 0 20px) */}
+      <section className="sppb-section bg-[#f9f9f9] pt-[70px] pb-[20px]">
+        <div className="container-bs">
+          <div className="sppb-row">
+            <div className="sppb-col text-center">
+              <Wow animation="fadeInUp" delay={100}>
+                <h6>
+                  <span>{whatWeOffer.kicker}</span>
+                </h6>
+              </Wow>
+              <Wow animation="fadeInUp" delay={300}>
+                <h2>{whatWeOffer.heading}</h2>
+              </Wow>
+              <Divider center />
+            </div>
+            {columns.map((items, c) => (
+              <div key={c} className="sppb-col sppb-col-lg-4">
+                {items.map((item, j) => (
+                  <Wow key={item.title} animation="fadeInUp" delay={featureDelays[c * 2 + j]} className="mb-[50px]">
+                    <div>
+                      <span className="inline-block text-center">
+                        <span className="inline-block h-[50px] w-[50px] text-[50px] leading-[50px]">
+                          <Icon icon={featureIcons[item.icon]} />
+                        </span>
+                      </span>
+                    </div>
+                    <h3 className="mt-[20px] mb-2 text-[16px] leading-[22px] font-bold text-[#4a4a4a]">{item.title}</h3>
+                    <p>
+                      <RichText value={item.text} />
+                    </p>
+                  </Wow>
+                ))}
+              </div>
+            ))}
+            <div className="sppb-col sppb-col-lg-4">
+              {/* The original fixes this image at 600px high; it is cropped to that box rather than stretched. */}
+              <Image
+                src={award.src}
+                width={award.width}
+                height={award.height}
+                alt={award.alt}
+                sizes="(min-width: 992px) 400px, 100vw"
+                className="block h-[600px] w-auto max-w-full rounded-[10px] object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Our key focus area (padding 75px 0 10px) */}
+      <section className="sppb-section pt-[75px] pb-[10px]">
+        <div className="container-bs">
+          <div className="text-center">
+            <Wow animation="fadeInUp" delay={100}>
+              <h6>{keyFocus.kicker}</h6>
+            </Wow>
+            <Wow animation="fadeInUp" delay={300}>
+              <h2>{keyFocus.heading}</h2>
+            </Wow>
+          </div>
+          <Divider center />
+          <Wow animation="fadeInUp" delay={500}>
+            <BlockNumber number={first.number} title={first.title}>
+              {first.paragraphs.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </BlockNumber>
+          </Wow>
+          {/* Nested section (padding 75px 0): training photo + focus areas 02 and 03 */}
+          <div className="py-[75px]">
+            <div className="sppb-row">
+              <div className="sppb-col sppb-col-6">
+                <Image
+                  src={training.src}
+                  width={training.width}
+                  height={training.height}
+                  alt={training.alt}
+                  sizes="(min-width: 1400px) 630px, (min-width: 768px) 50vw, 100vw"
+                  className="block h-auto w-full rounded-[10px]"
+                />
+              </div>
+              <div className="sppb-col sppb-col-6">
+                {rest.map((item, i) => (
+                  <Wow key={item.number} animation="fadeInUp" delay={700 + i * 200}>
+                    <BlockNumber number={item.number} title={item.title}>
+                      {item.paragraphs.join(" ")}
+                    </BlockNumber>
+                  </Wow>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get a copy (padding 10px 0 75px): typing headline + WhatsApp, and the publications carousel */}
+      <section className="sppb-section pt-[10px] pb-[75px]">
+        <div className="container-bs">
+          <div className="sppb-row">
+            <div className="sppb-col sppb-col-6">
+              <Wow animation="fadeInLeft" delay={100}>
+                <p>{getACopy.kicker}</p>
+              </Wow>
+              <AnimatedHeading before={getACopy.headingBefore} words={getACopy.animatedWords} after={getACopy.headingAfter} />
+              <Divider />
+              <h1>{whatsappBlock.lead}</h1>
+              <h1>
+                <WhatsAppNumber />
+              </h1>
+            </div>
+            <div className="sppb-col sppb-col-6">
+              <ImageCarousel slides={getACopy.carousel.map((k) => images[k])} label="Publications" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

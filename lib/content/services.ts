@@ -51,7 +51,7 @@ export const services = {
         title: "Public Speaking",
         text: ["We ", { b: "speak to audiences" }, " across board: - Schools, Churches and group settings tailored for you."],
       },
-    ] satisfies readonly { icon: string; title: string; text: Rich }[],
+    ] satisfies readonly { icon: "chalkboard-user" | "book-open-reader" | "comment-medical" | "bullhorn"; title: string; text: Rich }[],
   },
 
   keyFocus: {

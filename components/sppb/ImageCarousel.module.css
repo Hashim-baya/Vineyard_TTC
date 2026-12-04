@@ -1,0 +1,104 @@
+/*
+ * sppagebuilder.css (.sppb-carousel-extended*, .sppb-image-carousel-layout1) and the Services addon settings:
+ * data-height-xl/lg/md 500, sm 400, xs 300 (sp_carousel.js picks them by window.innerWidth > 720 / > 540),
+ * data-margin-xl 15 (applies only above 1140px), dots 12px #dbdbdb with the active one #373bff.
+ * The original stretches the photos to the box (object-fit: fill); they are cropped (cover) here instead.
+ */
+.carousel {
+  --gap: 0px;
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+}
+@media (min-width: 1141px) {
+  .carousel {
+    --gap: 15px;
+  }
+}
+
+.list {
+  position: relative;
+  overflow: hidden;
+}
+.stage {
+  display: flex;
+  height: 300px;
+  gap: var(--gap);
+}
+@media (min-width: 541px) {
+  .stage {
+    height: 400px;
+  }
+}
+@media (min-width: 721px) {
+  .stage {
+    height: 500px;
+  }
+}
+.item {
+  position: relative;
+  flex: 0 0 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.item img {
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.dots {
+  position: absolute;
+  right: 0;
+  bottom: -30px;
+  left: 0;
+  z-index: 3;
+  height: 20px;
+}
+.dots ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+.dots li {
+  position: relative;
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #dbdbdb;
+  line-height: 12px;
+  transition: all 0.5s ease 0s;
+}
+.dots button {
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.dots button span {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  background: #373bff;
+  opacity: 0;
+}
+.dots li.activeDot span,
+.dots li:hover span {
+  opacity: 1;
+}
+.dots button:focus-visible {
+  outline: 2px solid #373bff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage {
+    transition: none !important;
+  }
+}

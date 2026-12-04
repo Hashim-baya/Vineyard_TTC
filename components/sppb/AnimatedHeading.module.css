@@ -1,0 +1,62 @@
+/* sppagebuilder.css: .sppb-addon-animated-heading / .animated-heading-text.text-clip; inline CSS colours #333 / #3366FF */
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  color: #333;
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.before,
+.after {
+  position: relative;
+  z-index: 1;
+}
+.before {
+  margin-right: 8px;
+}
+.after {
+  margin-left: 8px;
+}
+
+.words {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+  color: #3366ff;
+  text-align: center;
+  vertical-align: top;
+  /* jQuery .animate() default easing "swing" */
+  transition: width 600ms cubic-bezier(0.37, 0, 0.63, 1);
+}
+.words::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2px;
+  height: 100%;
+  background-color: #aebcb9;
+}
+.words > span {
+  white-space: nowrap;
+}
+.visible {
+  position: relative;
+}
+.hidden {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .words {
+    transition: none;
+  }
+}
