@@ -7,7 +7,10 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
   return (
     <>
       <Header />
-      <main id="sp-main">{children}</main>
+      {/* overflow-x: clip, like Helix's .body-innerwrapper (overflow-x: hidden): reveal animations never widen the page. */}
+      <main id="sp-main" className="overflow-x-clip">
+        {children}
+      </main>
       <Footer />
       <ScrollToTop />
     </>

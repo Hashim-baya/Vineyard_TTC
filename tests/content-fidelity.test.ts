@@ -53,7 +53,7 @@ function buildCorpus() {
 const corpus = buildCorpus();
 
 /** Collects copy strings from a content object, skipping non-copy fields (links, image keys, icons, ids). */
-const SKIP_KEYS = new Set(["href", "image", "icon", "logos", "carousel", "slug", "published", "social", "background", "url", "number"]);
+const SKIP_KEYS = new Set(["href", "image", "icon", "logos", "carousel", "slug", "published", "social", "background", "url", "number", "overlay"]);
 function collect(value: unknown, out: string[] = [], key = ""): string[] {
   if (SKIP_KEYS.has(key)) return out;
   if (typeof value === "string") {

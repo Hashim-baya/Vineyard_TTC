@@ -1,0 +1,65 @@
+/*
+ * SP Page Builder "Overlay Image" addon as used on the original home page:
+ * class "image-effect-slide-left", content "title-subtitle-bottom-left", height 300px,
+ * overlay linear-gradient(45deg, rgba(127,0,255,.8) 0%, rgba(225,0,255,.7) 100%) that clears on hover.
+ */
+.card {
+  position: relative;
+  display: flex;
+  height: 300px;
+  padding: 35px;
+  overflow: hidden;
+  backface-visibility: hidden;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.imageWrap {
+  position: absolute;
+  inset: 0;
+}
+/* Slide-left: the photo is 50px wider and shifted left; it slides back on hover. */
+.image {
+  position: relative;
+  width: calc(100% + 50px);
+  height: 100%;
+  transform: translate3d(-50px, 0, 0);
+  transition: 0.35s;
+}
+.image img {
+  object-fit: cover;
+  object-position: center;
+}
+.card:hover .image {
+  transform: translate3d(0, 0, 0);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, rgba(127, 0, 255, 0.8) 0%, rgba(225, 0, 255, 0.7) 100%);
+  transition: 0.4s linear;
+}
+.card:hover .overlay {
+  background: transparent;
+}
+
+.text {
+  position: relative;
+  z-index: 1;
+}
+.title,
+.subtitle {
+  margin-top: 0;
+  color: #fff;
+  transform: translate3d(15px, 0, 0);
+  transition: 0.35s;
+}
+.subtitle {
+  margin-bottom: 0;
+  transition: 0.45s;
+}
+.card:hover .title,
+.card:hover .subtitle {
+  transform: translate3d(0, 0, 0);
+}

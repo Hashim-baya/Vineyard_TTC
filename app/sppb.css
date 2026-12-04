@@ -1,0 +1,192 @@
+/*
+ * SP Page Builder primitives, reproduced from the original site's CSS:
+ * components/com_sppagebuilder/assets/css/sppagebuilder.css, animate.min.css, js_slider.css,
+ * and the per-section inline styles of each page (reference/pages/<page>/page.html).
+ * Class names follow the original so the reference CSS can be checked side by side.
+ */
+@layer components {
+  /* ---- Layout ------------------------------------------------------------------------------ */
+  .sppb-section {
+    position: relative;
+    z-index: 1;
+  }
+  .sppb-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline: -15px;
+  }
+  /* A column ("sppb-row-column" with the per-column width from the inline CSS).
+     Widths apply from 768px; below that every column is 100% (the original's max-width:767.98px rules). */
+  .sppb-col {
+    position: relative;
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding-inline: 15px;
+  }
+  @media (min-width: 768px) {
+    .sppb-col-3 {
+      flex-basis: 25%;
+      max-width: 25%;
+    }
+    .sppb-col-4 {
+      flex-basis: 33.333333%;
+      max-width: 33.333333%;
+    }
+    .sppb-col-6 {
+      flex-basis: 50%;
+      max-width: 50%;
+    }
+  }
+  .sppb-row-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  .sppb-section > .container-bs {
+    position: relative;
+    z-index: 3;
+  }
+
+  /* ---- Divider: inline-block inside a line box, exactly like the original (adds the line-box gap). */
+  .sppb-divider-wrap {
+    text-align: left;
+  }
+  .sppb-divider-wrap.center {
+    text-align: center;
+  }
+  .sppb-divider {
+    display: inline-block;
+    width: 100px;
+    margin: 10px 0 30px;
+    border-bottom: 1px solid #cccccc;
+  }
+
+  /* ---- Buttons ------------------------------------------------------------------------------ */
+  .sppb-btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    white-space: pre-line;
+    vertical-align: middle;
+    user-select: none;
+    border: 1px solid transparent;
+    padding: 8px 12px;
+    font-size: 16px;
+    line-height: 1.25;
+    border-radius: 4px;
+    transition: all 0.15s ease-in-out;
+    cursor: pointer;
+    background-color: rgb(78, 170, 200);
+    color: #fff;
+  }
+  .sppb-btn:hover,
+  .sppb-btn:focus {
+    background-color: #3d3272;
+    color: #fff;
+  }
+  .sppb-btn:focus-visible {
+    outline: 0;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  }
+  .sppb-btn-lg {
+    padding: 8px 16px;
+    font-size: 20px;
+    line-height: 1.5;
+    border-radius: 5px;
+  }
+
+  /* ---- Images ------------------------------------------------------------------------------- */
+  .sppb-image {
+    display: inline-block;
+    position: relative;
+    max-width: 100%;
+    vertical-align: middle;
+    transition: all 0.4s ease;
+  }
+  .sppb-image > img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .sppb-image.rounded,
+  .sppb-image.rounded > img {
+    border-radius: 10px;
+  }
+
+  /* ---- Scroll reveal ("sppb-wow" + animate.css). Hidden only when JavaScript runs (html[data-js]). */
+  html[data-js] .sppb-wow:not(.sppb-animated) {
+    visibility: hidden;
+  }
+  .sppb-wow.sppb-animated {
+    animation-duration: var(--wow-duration, 800ms);
+    animation-delay: var(--wow-delay, 0ms);
+    animation-fill-mode: both;
+  }
+  .sppb-animated.fadeIn {
+    animation-name: fadeIn;
+  }
+  .sppb-animated.fadeInUp {
+    animation-name: fadeInUp;
+  }
+  .sppb-animated.fadeInLeft {
+    animation-name: fadeInLeft;
+  }
+  .sppb-animated.fadeInRight {
+    animation-name: fadeInRight;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-20px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translate3d(20px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.3, 0.3, 0.3);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-js] .sppb-wow:not(.sppb-animated) {
+    visibility: visible;
+  }
+}

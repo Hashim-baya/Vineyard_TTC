@@ -1,6 +1,16 @@
 import type { ImageKey } from "@/lib/images";
 import type { Link } from "./types";
 
+export type HeroSlide = {
+  image: ImageKey;
+  kicker: string;
+  heading: string;
+  headingBold: boolean;
+  overlay: string;
+  /** First button is the filled blue one, the second the white one (original styles). */
+  buttons: readonly Link[];
+};
+
 /** Home page (/). Source: reference/pages/root/ and reference/pages/index_php_home2/. Original section order. */
 export const home = {
   title: "Home",
@@ -11,6 +21,10 @@ export const home = {
         image: "heroSlide1",
         kicker: "EXPERIENCE EXCELLENCE WITH THE WORLD'S TOP",
         heading: "COUNSELING AND LIFE COACHING EXPERTS",
+        /** Slide 1 wraps its heading in <strong>; slide 2 does not (original markup). */
+        headingBold: true,
+        /** ".sp-background:after" overlay from the slider's inline CSS. */
+        overlay: "linear-gradient(90deg, rgba(0, 0, 0, 0.68) 31%, rgba(0, 0, 0, 0.61) 49%)",
         buttons: [
           { label: "LEARN MORE", href: "/about" },
           { label: "BOOK NOW", href: "/contact" },
@@ -20,9 +34,11 @@ export const home = {
         image: "heroSlide2",
         kicker: "ALLOWING WHAT WE KNOW, SKILLS AND ENCOUNTERS",
         heading: "TO BENEFIT OTHERS TO BLOSSOM AND ABOUND",
+        headingBold: false,
+        overlay: "linear-gradient(273deg, rgba(0, 0, 0, 0.7) 67%, rgba(0, 0, 0, 0.55) 100%)",
         buttons: [{ label: "LEARN MORE", href: "/services" }],
       },
-    ] satisfies readonly { image: ImageKey; kicker: string; heading: string; buttons: readonly Link[] }[],
+    ] satisfies readonly HeroSlide[],
   },
 
   /** Three bordered boxes under the hero. No links on the original. Icons are Font Awesome glyphs. */
@@ -112,8 +128,8 @@ export const home = {
   bookSession: {
     image: "bookSession" as ImageKey,
     kicker: "BOOK SESSION",
-    /** Rendered as: Get a Free <strong>CONSULTATION</strong> Right Now */
-    heading: ["Get a Free ", { b: "CONSULTATION" }, " Right Now"] as const,
+    /** Rendered as: Get a Free <b>CONSULTATION Right Now</b> (original markup) */
+    heading: ["Get a Free ", { b: "CONSULTATION Right Now" }] as const,
     text: "Most of the time, you just need someone to share. Our experienced psychologists and counsellors will listen to your concerns. So the first 20 minutes counselling is always absolutely free.",
     button: { label: "BOOK NOW", href: "/contact" },
   },

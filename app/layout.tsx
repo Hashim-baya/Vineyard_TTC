@@ -32,8 +32,13 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" className={montserrat.variable}>
-      <body id="top">{children}</body>
+    // suppressHydrationWarning: the inline script below adds data-js to <html> before React hydrates.
+    <html lang="en-GB" className={montserrat.variable} suppressHydrationWarning>
+      <body id="top">
+        {/* Marks that JavaScript runs, so scroll-reveal content may start hidden (it stays visible without JS). */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.setAttribute('data-js','')" }} />
+        {children}
+      </body>
     </html>
   );
 }
