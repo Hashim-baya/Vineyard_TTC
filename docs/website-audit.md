@@ -70,8 +70,8 @@ The full verbatim text of each page is in `reference/pages/<page>/text.txt`. Hid
 ### 4.1 Home (`/`)
 1. **Hero slider**: 600 px high, full width, 2 slides with dot navigation, auto-advancing. Background photos: slide 1 `trainer-7.jpg`, slide 2 `trainer-14.jpg`, each with a dark overlay
    - Slide 1: "EXPERIENCE EXCELLENCE WITH THE WORLD'S TOP" / "COUNSELING AND LIFE COACHING EXPERTS" with the buttons LEARN MORE (→ about) and BOOK NOW (→ contact)
-   - Slide 2: "ALLOWING WHAT WE KNOW, SKILLS AND ENCOUNTERS" / "TO BENEFIT OTHERS TO BLOSSOM AND ABOUND" with the button LEARN MORE
-2. **Three feature boxes**: Counselling Psychology, Training Consultancy, Mentor & Coach. Each has a circular icon, a light-blue border, centred text and links (services, about, contact)
+   - Slide 2: "ALLOWING WHAT WE KNOW, SKILLS AND ENCOUNTERS" / "TO BENEFIT OTHERS TO BLOSSOM AND ABOUND" with the button LEARN MORE (→ services)
+2. **Three feature boxes**: Counselling Psychology, Training Consultancy, Mentor & Coach. Each has a circular icon, a light-blue border and centred text. The boxes contain **no links** (corrected in Stage 2: the links seen during the audit belong to the hero slider buttons and their carousel clones)
 3. **Why choose us**: grey background (#f6f8f9). Kicker "WHY CHOOSE US", an H2 and a divider, then four columns (Dependable, Privacy, Competence, Expertise), each with a coloured left border
 4. **Who we are**: image `consultation.jpg` on the left (rounded corners), H3 and paragraph on the right, ABOUT US button
 5. **What we offer for you**: four purple-overlay image cards: Training Consultancy (`trainer-7.jpg`), Coaching & Mentoring (`trainer-14.jpg`), Public Speaking (`lnr-1.jpg`), Counselling (`consulting2.jpg`)
@@ -139,7 +139,19 @@ The live form posts to Joomla's `com_contact`. Recipient: the Joomla contact rec
 | I-7 | Every page has the same meta description, and there is no canonical tag or sitemap. | Keep the original titles and description; add a canonical tag and sitemap as the brief requires. |
 | I-8 | Spelling in the original ("Practioners", "focuse", "Counseling/Counselling" mixed, "a successful … professionals"). | Preserved verbatim, per the brief. |
 | I-9 | Contact-form recipient address is not visible from outside. | Default to info@vineyardttc.co.ke. **Confirm, and choose an email-sending service** (e.g. Resend, SMTP from the current host). |
-| I-10 | Several originals are very large (award.jpg 14 MB at 6000 × 4000, img_9063.jpg 16 MB). | Keep the originals untouched in `public/`, and let `next/image` produce responsive versions at request time. The source files are not recompressed. |
+| I-10 | Several originals are very large (award.jpg 14 MB at 6000 × 4000, img_9063.jpg 16 MB). | Superseded in Stage 2, on the owner's instruction to add an optimised version only if it stays faithful. The six photographs over 5 MB are served as 2400 px, q90 delivery copies (PSNR 44.8–50.3 dB, visually indistinguishable); the originals are preserved in `reference/original-assets/images/`. See [asset-inventory.md](asset-inventory.md). |
+| I-11 | Team-card hover social links do not match the people on the cards. Both doctors' cards link to Susan Daisy Muga's Facebook (`daisy.muga.35`) and Twitter (`daisymuga`), and to a LinkedIn profile for Favours Adeya. | Reproduced exactly as published (the content is preserved). **Flagged for the owner:** supply the correct profile URLs, or confirm removal, in `lib/content/about.ts`. |
+
+### 6.1 Owner decisions (Stage 2/3 authorisation)
+
+| Issue | Decision | Implemented in |
+| --- | --- | --- |
+| I-1 | Every "Contact Us" link goes to the working contact page; appearance and wording are unchanged; the 403 is not reproduced. | `lib/site.ts` (navigation), `proxy.ts` (`/index.php/contact` 301 → `/contact`) |
+| I-2 | Keep the article in full: title, body, formatting and images, without rewriting. | `lib/content/insights.ts` (verbatim `articleBody` HTML) |
+| I-3 | Keep all five icons with the same look and placement. Destinations live in a central config; no invented URLs. | `lib/social.ts` (all `href: null` until verified URLs are supplied) |
+| I-4 | Make the existing number clickable via `wa.me`, with no visual change and no new button. | `components/ui/WhatsAppNumber.tsx` |
+| I-6 | Rebuild the off-canvas search as a functional site search over the published content, without external services. | `lib/search.ts`, `app/(site)/search/page.tsx` |
+| I-9 | Contact form sends through Resend to info@vineyardttc.co.ke, server-side only, with validation, spam protection and duplicate prevention. | `lib/contact/*`. See [contact-form.md](contact-form.md). **Delivery is untested** (no API key). |
 
 ## 7. Status
 

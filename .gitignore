@@ -1,8 +1,34 @@
-node_modules/
-.next/
-out/
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# testing
+/coverage
+/test-results/
+/playwright-report/
+
+# env files: never commit secrets (.env.example is the documented template)
 .env*
 !.env.example
-*.log
+
+# platform / local
+.vercel
 .DS_Store
-reference/original-assets/
+*.pem
+npm-debug.log*
+*.log
+
+# temporary browser profiles and scratch captures
+/tmp/
+**/chrome-profile/
+
+# original-site captures: commit the original images (owner: preserve originals);
+# keep the third-party template/vendor CSS, JS and fonts local only
+/reference/original-assets/*
+!/reference/original-assets/images/

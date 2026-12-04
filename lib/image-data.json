@@ -1,0 +1,176 @@
+{
+  "logo": {
+    "src": "/images/branding/vineyard-logo.png",
+    "width": 1004,
+    "height": 416,
+    "alt": "Vineyard Transformative Training & Counseling"
+  },
+  "favicon": {
+    "src": "/images/branding/favicon.png",
+    "width": 52,
+    "height": 48,
+    "alt": ""
+  },
+  "heroSlide1": {
+    "src": "/images/homepage/hero-slide-1-trainer-7.jpg",
+    "width": 4000,
+    "height": 1800,
+    "alt": ""
+  },
+  "heroSlide2": {
+    "src": "/images/homepage/hero-slide-2-trainer-14.jpg",
+    "width": 4000,
+    "height": 1800,
+    "alt": ""
+  },
+  "offerPublicSpeaking": {
+    "src": "/images/homepage/offer-public-speaking-lnr-1.jpg",
+    "width": 3051,
+    "height": 1373,
+    "alt": ""
+  },
+  "offerCounselling": {
+    "src": "/images/homepage/offer-counselling-consulting2.jpg",
+    "width": 2001,
+    "height": 1333,
+    "alt": ""
+  },
+  "whoWeAre": {
+    "src": "/images/homepage/who-we-are-consultation.jpg",
+    "width": 2001,
+    "height": 1333,
+    "alt": "Image"
+  },
+  "bookSession": {
+    "src": "/images/homepage/book-session-book-now.jpg",
+    "width": 2001,
+    "height": 1333,
+    "alt": "Image"
+  },
+  "countersBackground": {
+    "src": "/images/backgrounds/counters-lnr-7.jpg",
+    "width": 2048,
+    "height": 922,
+    "alt": ""
+  },
+  "iconYears": {
+    "src": "/images/icons/counter-years-calendar.png",
+    "width": 140,
+    "height": 119,
+    "alt": "Image"
+  },
+  "iconPsychologists": {
+    "src": "/images/icons/counter-psychologists-clipboard.png",
+    "width": 100,
+    "height": 120,
+    "alt": "Image"
+  },
+  "iconLifeCoaches": {
+    "src": "/images/icons/counter-life-coaches-people.png",
+    "width": 140,
+    "height": 119,
+    "alt": "Image"
+  },
+  "iconMedical": {
+    "src": "/images/icons/counter-medical-stethoscope.png",
+    "width": 428,
+    "height": 407,
+    "alt": "Image"
+  },
+  "clientTreasury": {
+    "src": "/images/clients/national-treasury.jpg",
+    "width": 347,
+    "height": 90,
+    "alt": "The National Treasury & Economic Planning"
+  },
+  "clientKpc": {
+    "src": "/images/clients/kpc.png",
+    "width": 347,
+    "height": 90,
+    "alt": "KPC"
+  },
+  "clientApk": {
+    "src": "/images/clients/administrative-professionals-of-kenya.png",
+    "width": 347,
+    "height": 90,
+    "alt": "Administrative Professionals of Kenya"
+  },
+  "clientKenasa": {
+    "src": "/images/clients/kenasa.png",
+    "width": 347,
+    "height": 90,
+    "alt": "The Kenya National Secretaries Association"
+  },
+  "award": {
+    "src": "/images/about/paya-2019-award.jpg",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Image"
+  },
+  "teamSusan": {
+    "src": "/images/team/susan-daisy-anyango-muga.jpg",
+    "width": 553,
+    "height": 658,
+    "alt": "Susan Daisy Anyango Muga"
+  },
+  "teamAdeya": {
+    "src": "/images/team/dr-favours-adeya.jpg",
+    "width": 553,
+    "height": 658,
+    "alt": "Dr Favours Adeya, MBChB"
+  },
+  "teamSaida": {
+    "src": "/images/team/dr-saida-salim.jpeg",
+    "width": 1034,
+    "height": 1336,
+    "alt": "Dr Saida Salim"
+  },
+  "servicesHero": {
+    "src": "/images/backgrounds/services-hero-trainer-9.jpg",
+    "width": 4000,
+    "height": 1800,
+    "alt": ""
+  },
+  "servicesAward": {
+    "src": "/images/services/what-we-offer-award-img-9063.jpg",
+    "width": 1600,
+    "height": 2400,
+    "alt": "Image"
+  },
+  "servicesTraining": {
+    "src": "/images/services/key-focus-training-session.jpg",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Image"
+  },
+  "publication1": {
+    "src": "/images/services/publication-1-book.jpg",
+    "width": 2294,
+    "height": 2400,
+    "alt": ""
+  },
+  "publication2": {
+    "src": "/images/services/publication-2-book4.jpg",
+    "width": 2294,
+    "height": 2400,
+    "alt": ""
+  },
+  "publication3": {
+    "src": "/images/services/publication-3-book3.jpg",
+    "width": 2294,
+    "height": 2400,
+    "alt": ""
+  },
+  "publication4": {
+    "src": "/images/services/publication-4-book2.jpg",
+    "width": 2294,
+    "height": 2400,
+    "alt": ""
+  },
+  "blogLegacy": {
+    "src": "/images/blog/the-making-of-a-legacy-blog12.jpg",
+    "width": 1140,
+    "height": 641,
+    "alt": "The Making of a Legacy: First Steps in the Trump Era"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "$comment": "Single source of truth for site images. 'original' is the path on the original Joomla site (byte-exact copy kept in reference/original-assets/). 'file' is the path under public/. 'delivery' images are high-quality resized copies of very large originals; all others are byte-identical copies. Width/height describe 'file'. Run: npm run images",
+  "images": {
+    "logo": {
+      "original": "/images/vineyard-logo.png",
+      "file": "/images/branding/vineyard-logo.png",
+      "alt": "Vineyard Transformative Training & Counseling",
+      "usage": "Header logo (210×87) and footer logo (300×124), all pages"
+    },
+    "favicon": {
+      "original": "/images/tripple-e-training--counselling-favicon-black.png",
+      "file": "/images/branding/favicon.png",
+      "alt": "",
+      "usage": "Browser tab icon (<link rel=\"icon\">), all pages. Also copied byte-identical to app/icon.png"
+    },
+    "heroSlide1": {
+      "original": "/images/2024/08/07/trainer-7.jpg",
+      "file": "/images/homepage/hero-slide-1-trainer-7.jpg",
+      "alt": "",
+      "usage": "Home hero slide 1 background; Home 'Training Consultancy' offer card background"
+    },
+    "heroSlide2": {
+      "original": "/images/2024/08/07/trainer-14.jpg",
+      "file": "/images/homepage/hero-slide-2-trainer-14.jpg",
+      "alt": "",
+      "usage": "Home hero slide 2 background; Home 'Coaching & Mentoring' offer card background"
+    },
+    "offerPublicSpeaking": {
+      "original": "/images/2024/08/13/lnr-1.jpg",
+      "file": "/images/homepage/offer-public-speaking-lnr-1.jpg",
+      "alt": "",
+      "usage": "Home 'Public Speaking' offer card background"
+    },
+    "offerCounselling": {
+      "original": "/images/2024/09/05/consulting2.jpg",
+      "file": "/images/homepage/offer-counselling-consulting2.jpg",
+      "alt": "",
+      "usage": "Home 'Counselling' offer card background"
+    },
+    "whoWeAre": {
+      "original": "/images/2024/09/05/consultation.jpg",
+      "file": "/images/homepage/who-we-are-consultation.jpg",
+      "alt": "Image",
+      "usage": "Home 'Who we are' image (630×420)"
+    },
+    "bookSession": {
+      "original": "/images/2024/09/05/book-now.jpg",
+      "file": "/images/homepage/book-session-book-now.jpg",
+      "alt": "Image",
+      "usage": "Home 'Book session' image (630×420)"
+    },
+    "countersBackground": {
+      "original": "/images/2024/09/03/lnr-7.jpg",
+      "file": "/images/backgrounds/counters-lnr-7.jpg",
+      "alt": "",
+      "usage": "Home counters section background"
+    },
+    "iconYears": {
+      "original": "/images/2024/08/07/counter_icon1-140x119.png",
+      "file": "/images/icons/counter-years-calendar.png",
+      "alt": "Image",
+      "usage": "Home counter 'Years of Experience' (80×68)"
+    },
+    "iconPsychologists": {
+      "original": "/images/2024/08/07/counter_icon2-100x120.png",
+      "file": "/images/icons/counter-psychologists-clipboard.png",
+      "alt": "Image",
+      "usage": "Home counter 'Counselling Psychologists' (60×72)"
+    },
+    "iconLifeCoaches": {
+      "original": "/images/2024/08/07/counter_icon3-140x119.png",
+      "file": "/images/icons/counter-life-coaches-people.png",
+      "alt": "Image",
+      "usage": "Home counter 'Life Coaches' (80×68)"
+    },
+    "iconMedical": {
+      "original": "/images/2024/09/24/medical.png",
+      "file": "/images/icons/counter-medical-stethoscope.png",
+      "alt": "Image",
+      "usage": "Home counter 'Medical Practioners' (70×67)"
+    },
+    "clientTreasury": {
+      "original": "/images/treasury.jpg",
+      "file": "/images/clients/national-treasury.jpg",
+      "alt": "The National Treasury & Economic Planning",
+      "usage": "'Our Clients' logo 1 (300×78), Home and About"
+    },
+    "clientKpc": {
+      "original": "/images/kpc.png",
+      "file": "/images/clients/kpc.png",
+      "alt": "KPC",
+      "usage": "'Our Clients' logo 2 (300×78), Home and About"
+    },
+    "clientApk": {
+      "original": "/images/treasury3.png",
+      "file": "/images/clients/administrative-professionals-of-kenya.png",
+      "alt": "Administrative Professionals of Kenya",
+      "usage": "'Our Clients' logo 3 (300×78), Home and About"
+    },
+    "clientKenasa": {
+      "original": "/images/KENASA.png",
+      "file": "/images/clients/kenasa.png",
+      "alt": "The Kenya National Secretaries Association",
+      "usage": "'Our Clients' logo 4 (300×78), Home and About"
+    },
+    "award": {
+      "original": "/images/2024/09/03/award.jpg",
+      "file": "/images/about/paya-2019-award.jpg",
+      "delivery": true,
+      "alt": "Image",
+      "usage": "About 'PAYA 2019 Award Winner' image (630×420)"
+    },
+    "teamSusan": {
+      "original": "/images/2024/09/26/profile-muga.jpg",
+      "file": "/images/team/susan-daisy-anyango-muga.jpg",
+      "alt": "Susan Daisy Anyango Muga",
+      "usage": "About team card (410×488)"
+    },
+    "teamAdeya": {
+      "original": "/images/2024/09/05/adeya.jpg",
+      "file": "/images/team/dr-favours-adeya.jpg",
+      "alt": "Dr Favours Adeya, MBChB",
+      "usage": "About team card (410×488)"
+    },
+    "teamSaida": {
+      "original": "/images/2024/10/01/whatsapp-image-2024-09-27-at-11.27.03-am.jpeg",
+      "file": "/images/team/dr-saida-salim.jpeg",
+      "alt": "Dr Saida Salim",
+      "usage": "About team card (410×530)"
+    },
+    "servicesHero": {
+      "original": "/images/2024/09/04/trainer-9.jpg",
+      "file": "/images/backgrounds/services-hero-trainer-9.jpg",
+      "alt": "",
+      "usage": "Services 'Our Services' hero background"
+    },
+    "servicesAward": {
+      "original": "/images/2024/09/04/img_9063.jpg",
+      "file": "/images/services/what-we-offer-award-img-9063.jpg",
+      "delivery": true,
+      "alt": "Image",
+      "usage": "Services 'What we offer' image"
+    },
+    "servicesTraining": {
+      "original": "/images/2025/04/15/whatsapp-image-2025-01-29-at-1.38.07-pm1.jpg",
+      "file": "/images/services/key-focus-training-session.jpg",
+      "alt": "Image",
+      "usage": "Services 'Our key focus area' image"
+    },
+    "publication1": {
+      "original": "/images/2024/09/03/book.jpg",
+      "file": "/images/services/publication-1-book.jpg",
+      "delivery": true,
+      "alt": "",
+      "usage": "Services 'Get a copy' carousel slide 1"
+    },
+    "publication2": {
+      "original": "/images/2024/09/19/book4.jpg",
+      "file": "/images/services/publication-2-book4.jpg",
+      "delivery": true,
+      "alt": "",
+      "usage": "Services 'Get a copy' carousel slide 2"
+    },
+    "publication3": {
+      "original": "/images/2024/09/19/book3.jpg",
+      "file": "/images/services/publication-3-book3.jpg",
+      "delivery": true,
+      "alt": "",
+      "usage": "Services 'Get a copy' carousel slide 3"
+    },
+    "publication4": {
+      "original": "/images/2024/09/19/book2.jpg",
+      "file": "/images/services/publication-4-book2.jpg",
+      "delivery": true,
+      "alt": "",
+      "usage": "Services 'Get a copy' carousel slide 4"
+    },
+    "blogLegacy": {
+      "original": "/images/2021/08/27/blog12.jpg",
+      "file": "/images/blog/the-making-of-a-legacy-blog12.jpg",
+      "alt": "The Making of a Legacy: First Steps in the Trump Era",
+      "usage": "Vineyard Insights teaser (408×229) and article image (1140×641)"
+    }
+  }
+}

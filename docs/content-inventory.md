@@ -1,7 +1,7 @@
 # Content inventory
 
 **Source of truth for wording:** `reference/pages/<page>/text.txt` (visible text, exactly as rendered) and `page.html` (markup, including bold spans and hidden content).
-In Stage 2 all copy moves into `lib/content.ts`, verbatim. The "Reconstructed in" column will be filled in as each page is built.
+Since Stage 2, all copy lives verbatim in `lib/content/*.ts` (site-wide details in `lib/site.ts`). `tests/content-fidelity.test.ts` checks every string against the captures; only wording that is new by design is exempt, and the test lists it explicitly.
 
 Original spelling, punctuation and capitalisation are preserved, including "Practioners", "focuse", "Counseling/Counselling" and "a successful … professionals".
 
@@ -9,12 +9,13 @@ Original spelling, punctuation and capitalisation are preserved, including "Prac
 
 | Page | Capture folder | Reconstructed in |
 | --- | --- | --- |
-| Home | `reference/pages/root/` (`index_php_home2/` has the counters after animation) | pending (Stage 4) |
-| About | `reference/pages/index_php_about/` | pending |
-| Services | `reference/pages/index_php_services/` | pending |
-| Vineyard Insights | `reference/pages/index_php_vineyard_insights/` | pending |
-| Article | `reference/pages/index_php_vineyard_insights_the_making_of_a_legacy_first_steps_in_the_trump_era/` | pending (decision I-2) |
-| Contact | `reference/pages/index_php_contact_view_contact_id_1_contact_catid_4/` | pending |
+| Home | `reference/pages/root/` (`index_php_home2/` has the counters after animation) | `lib/content/home.ts`, `lib/content/shared.ts` |
+| About | `reference/pages/index_php_about/` | `lib/content/about.ts`, `lib/content/shared.ts` |
+| Services | `reference/pages/index_php_services/` | `lib/content/services.ts`, `lib/content/shared.ts` |
+| Vineyard Insights | `reference/pages/index_php_vineyard_insights/` | `lib/content/insights.ts` |
+| Article | `reference/pages/index_php_vineyard_insights_the_making_of_a_legacy_first_steps_in_the_trump_era/` | `lib/content/insights.ts` (body HTML verbatim, decision I-2) |
+| Contact | `reference/pages/index_php_contact_view_contact_id_1_contact_catid_4/` | `lib/content/contact.ts` |
+| Search (new route) | `reference/states/` (Smart Search wording) | `lib/content/search.ts` |
 
 ## Site-wide
 
@@ -67,11 +68,19 @@ These are recorded here verbatim because they only appear after interaction.
 **Dr Favours Adeya, MBChB**, Medical Practioner, and **Dr Saida Salim**, Medical Practitioner. Both pop-ups contain the same text on the original:
 > Patient-focused medical practitioner with background delivering attentive care. Focused on evaluating patients and making accurate diagnoses for proper treatment planning and disease prevention. Excellent problem-solver skilled at making high-risk decisions under immense pressure.
 >
-> - Promoting self-care, general health education and practical advice for patients to maintain positive wellbeing.
+> Promoting self-care, general health education and practical advice for patients to maintain positive wellbeing.
+>
 > - Providing patient after-care such as counselling and rehabilitation plans.
 > - Evidence-based pain management plans
 
-(The three sentences after the first paragraph run together in the extracted text, which indicates list items. Stage 4 will match the original markup in `page.html`.)
+Corrected in Stage 2 from the markup in `page.html`. The pop-up has **two paragraphs followed by a two-item list**; "Promoting self-care…" is a paragraph, not a list item.
+
+**Team-card hover social links** are reproduced as published:
+
+- **Susan:** Facebook `daisy.muga.35`, Twitter `daisymuga`, LinkedIn `daisy-muga-1719795a`.
+- **Both doctors:** Susan's Facebook and Twitter, plus a LinkedIn profile for Favours Adeya.
+
+The doctors' links are flagged as issue I-11 in the audit.
 
 ### Services: animated headline
 "Grab yourself a **COPY** of these inspiring publications." The animated word list is `COPY`, `COPY`, `COPY` (the same word three times), so it types and deletes "COPY" in a loop.
@@ -87,4 +96,14 @@ The full body is in the article's `text.txt`. It is template demo text (video ga
 
 ## Not retrievable
 
-Nothing outstanding. The contact-form recipient address cannot be seen from outside (decision I-9).
+Nothing outstanding.
+
+### Wording that is new by design
+
+These strings had no observable original.
+
+| Where | Text | Why |
+| --- | --- | --- |
+| Contact form, success | "Thank you for your email." | Joomla's standard `COM_CONTACT_EMAIL_THANKS` string. It could not be observed without sending mail from the live site. |
+| Contact form, failure / too fast / rate limited | See `lib/content/contact.ts` | The original's failure states could not be observed |
+| Search page, result count and empty query | See `lib/content/search.ts` | The live search index was empty, so it never showed results |

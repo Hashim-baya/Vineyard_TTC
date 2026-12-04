@@ -1,0 +1,128 @@
+{
+  "award": {
+    "original": {
+      "path": "/images/2024/09/03/award.jpg",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14205288,
+      "sha256": "7a9b7ea1026d8ca5f95a337d3f9f2b376e460ba1bf58e6117d5c4a4ac88af600"
+    },
+    "delivery": {
+      "path": "/images/about/paya-2019-award.jpg",
+      "width": 2400,
+      "height": 1600,
+      "bytes": 655247,
+      "sha256": "601992526af1b88e33e49bc2726c354b77912cd0f3601ef5104dd0971cd54064",
+      "quality": 90,
+      "iccKept": true
+    },
+    "aspectRatioDrift": 0,
+    "psnr@1260px": 48.52,
+    "psnr@630px": 48.3
+  },
+  "servicesAward": {
+    "original": {
+      "path": "/images/2024/09/04/img_9063.jpg",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 16170699,
+      "sha256": "ce8770f4d9f35a8ca1d541132f3de7f97e59d82b3e1e2d1679571a69f58cb6ff"
+    },
+    "delivery": {
+      "path": "/images/services/what-we-offer-award-img-9063.jpg",
+      "width": 1600,
+      "height": 2400,
+      "bytes": 536183,
+      "sha256": "76cf6f39a4da428f8ed0ea14b95348eec5e3674014afaf051f7e3a8cf16386dc",
+      "quality": 90,
+      "iccKept": true
+    },
+    "aspectRatioDrift": 0,
+    "psnr@1260px": 44.82,
+    "psnr@630px": 48.64
+  },
+  "publication1": {
+    "original": {
+      "path": "/images/2024/09/03/book.jpg",
+      "width": 3824,
+      "height": 4000,
+      "bytes": 8534067,
+      "sha256": "114c9884a59a6d38df533df507c047ad6c43e25e2ca63a5ab0ef4b928ef3cd71"
+    },
+    "delivery": {
+      "path": "/images/services/publication-1-book.jpg",
+      "width": 2294,
+      "height": 2400,
+      "bytes": 638160,
+      "sha256": "0ce1760d89b7f3157c531ee24a30ae911ec91c01831b08854fff78a94488b30b",
+      "quality": 90,
+      "iccKept": true
+    },
+    "aspectRatioDrift": 0.00017,
+    "psnr@1260px": 47.81,
+    "psnr@630px": 49.88
+  },
+  "publication2": {
+    "original": {
+      "path": "/images/2024/09/19/book4.jpg",
+      "width": 3824,
+      "height": 4000,
+      "bytes": 6823761,
+      "sha256": "841efc228522bb96623bb98304e277a7b4c457e679907eecf1e22f43b5b061bb"
+    },
+    "delivery": {
+      "path": "/images/services/publication-2-book4.jpg",
+      "width": 2294,
+      "height": 2400,
+      "bytes": 1034094,
+      "sha256": "432f22a46816cc50b869b1c9c6e1becdd9272847ab7aa1a6caeba1f15c483c9a",
+      "quality": 90,
+      "iccKept": true
+    },
+    "aspectRatioDrift": 0.00017,
+    "psnr@1260px": 46.45,
+    "psnr@630px": 48.7
+  },
+  "publication3": {
+    "original": {
+      "path": "/images/2024/09/19/book3.jpg",
+      "width": 3824,
+      "height": 4000,
+      "bytes": 5718155,
+      "sha256": "54dd8aa3fec7b98f5cf346a23ea3407d5c810fc8b95b5d230ff0c043dbe47129"
+    },
+    "delivery": {
+      "path": "/images/services/publication-3-book3.jpg",
+      "width": 2294,
+      "height": 2400,
+      "bytes": 780982,
+      "sha256": "3e5bde4103504df16cc752014332eacbf07b757f47611acf817b2b8cd4d2cd21",
+      "quality": 90,
+      "iccKept": true
+    },
+    "aspectRatioDrift": 0.00017,
+    "psnr@1260px": 47.68,
+    "psnr@630px": 50.33
+  },
+  "publication4": {
+    "original": {
+      "path": "/images/2024/09/19/book2.jpg",
+      "width": 3824,
+      "height": 4000,
+      "bytes": 6194952,
+      "sha256": "285ecb1cd9731ad5addd8170ce89ba255c7242ab25d5f85cba94cd069c2b0e44"
+    },
+    "delivery": {
+      "path": "/images/services/publication-4-book2.jpg",
+      "width": 2294,
+      "height": 2400,
+      "bytes": 891997,
+      "sha256": "e236a440446014069946596aba1bdbb2031d2a3d05270db34d12d39e6121751b",
+      "quality": 90,
+      "iccKept": true
+    },
+    "aspectRatioDrift": 0.00017,
+    "psnr@1260px": 47.24,
+    "psnr@630px": 49.85
+  }
+}
