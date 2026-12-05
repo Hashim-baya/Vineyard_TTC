@@ -195,8 +195,29 @@
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    /* Delays too: otherwise reveal animations keep content hidden for up to 0.7s before it appears (Stage 6). */
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * WCAG 2.4.11 Focus Not Obscured: when keyboard focus or an in-page link scrolls an element to the top of the
+ * window, keep it clear of the fixed (sticky) header, whose height is 40px / 50px (576px+) / 86px (992px+).
+ */
+html {
+  scroll-padding-top: 40px;
+}
+@media (min-width: 576px) {
+  html {
+    scroll-padding-top: 50px;
+  }
+}
+@media (min-width: 992px) {
+  html {
+    scroll-padding-top: 86px;
   }
 }

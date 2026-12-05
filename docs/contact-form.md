@@ -2,6 +2,8 @@
 
 **Status: built and tested locally with a fake mailer. End-to-end delivery has NOT been tested** because no Resend account, API key or verified sending domain is available yet. Until the test in [Go-live checklist](#go-live-checklist) passes, do not assume messages reach info@vineyardttc.co.ke.
 
+**Stage 6 audit (4 December 2026):** the implementation was reviewed and retested (see [Stage 6 audit results](#stage-6-audit-results)). Email delivery is **still untested**: Resend configuration is pending, and no credentials were created or invented.
+
 ## How it works
 
 The contact page at `/contact` reproduces the original Joomla form: Name, Email, Subject, Message, the Privacy Note checkbox and "Send Email". The form posts to a React Server Action, so it works with JavaScript turned off too.
@@ -72,6 +74,24 @@ All variables are server-only (none starts with `NEXT_PUBLIC_`). Template: [`.en
 - **No `CONTACT_FORM_SECRET` in production:** the server logs `CONTACT_FORM_SECRET must be set` and the form renders without a token, so every submission fails safely with the failure message. Implemented and tested in Stage 4: token verification returns `unconfigured` instead of throwing, and the page no longer crashes during render (it previously raised React error #441 in a production build).
 - **No `RESEND_API_KEY` or `RESEND_FROM_EMAIL`:** the server logs `[contact] send failed: Email is not configured…` and the visitor sees the failure message.
 
+## Remaining production requirements
+
+Everything below is outstanding. None of it can be done or verified from this repository, and none of it was done during the migration.
+
+| # | Requirement | Who | How to verify |
+| --- | --- | --- | --- |
+| 1 | A Resend account, and the sending domain (a subdomain of `vineyardttc.co.ke` is recommended) added and **verified** (DKIM and SPF records published in DNS; existing MX records untouched) | Domain owner / DNS manager | The Resend dashboard shows the domain as *Verified* |
+| 2 | A **sending-only** Resend API key, restricted to that domain, set as `RESEND_API_KEY` in the host's environment settings | Owner / deployer | Never in the repository or `.env.example` |
+| 3 | `RESEND_FROM_EMAIL` set to an address on the verified domain, e.g. `Website <website@…>` | Owner / deployer | Resend rejects any other domain |
+| 4 | `CONTACT_FORM_SECRET` set to 32 or more random characters (command in [Configuration](#configuration)) | Deployer | Without it every submission fails safely, and the server log says so |
+| 5 | `CONTACT_TO_EMAIL` left empty (defaults to `info@vineyardttc.co.ke`) or set deliberately | Deployer | — |
+| 6 | The site served behind a proxy or platform that sets `X-Forwarded-For` itself (Vercel and most managed hosts do). `next start` is not exposed directly; otherwise the per-IP rate limit can be bypassed with a forged header ([security-audit.md](security-audit.md), S-4) | Deployer | — |
+| 7 | If the public host name differs from the `Host` / `X-Forwarded-Host` the app sees, that origin added to `experimental.serverActions.allowedOrigins`; otherwise Next.js's CSRF check refuses submissions | Deployer | A test submission is accepted rather than refused |
+| 8 | On multi-instance or serverless hosting, the owner accepts that the rate limit is per instance ([Known limitation](#known-limitation)), or moves it to a shared store | Owner | — |
+| 9 | The [Go-live checklist](#go-live-checklist) end-to-end test passes on the deployed site | Owner + deployer | The email arrives at info@vineyardttc.co.ke |
+
+Until requirement 9 passes, the form must be described as "built, not yet delivering".
+
 ## Sender domain: what the domain owner must do
 
 No sender identity has been chosen and none is invented here. Resend only sends from domains that have been verified. The domain owner (or whoever manages the `vineyardttc.co.ke` DNS zone) must do the following.
@@ -118,3 +138,29 @@ A browser run against `next start` was also done locally:
 - **Valid submit without Resend configured:** showed the failure message and kept the visitor's text.
 
 No email was sent.
+
+## Stage 6 audit results
+
+Reviewed in code and retested in Chrome, Edge and Firefox against the production build (`next start`, no Resend credentials, temporary `CONTACT_FORM_SECRET` not set).
+
+| Check | How verified | Result |
+| --- | --- | --- |
+| Empty submission | Browser (3 browsers) and unit tests | All five fields marked (`aria-invalid`), the original Joomla alert shown through `role="alert"`, focus on Name. Nothing sent |
+| Invalid email | Browser and unit tests | "This value is not valid"; nothing sent |
+| Required fields and lengths, server-side | Unit tests (`contactSchema`) | Enforced on the server even when the browser check is skipped |
+| Honeypot | Unit test | Filled honeypot shows the normal success message and sends nothing |
+| Minimum completion time (3 s) | Unit tests | A token younger than 3 s is rejected with "Please wait a moment…"; an expired or forged token is rejected |
+| Rate limiting | Unit test | The third submission past a limit of 2 is refused; other clients are unaffected. Per-instance only (documented) |
+| Duplicate submission | Unit tests | The same idempotency key is not sent twice; after a failure the same key can be retried. The button is disabled while sending |
+| Missing environment variables | Browser (production build) and unit test | No `CONTACT_FORM_SECRET`: the page renders, the server logs the problem, and the submission shows the failure message. No Resend keys: the failure message is shown |
+| Provider failure | Unit test (mock provider returns an error) | Failure message; never success; the key is not remembered as delivered |
+| Success handling | Unit test with a mock provider that returns an id | "Thank you for your email." is shown only after the provider returns a message id (`submit.ts`, step 6) |
+| Header injection | Unit test | CR/LF removed from name, email and subject |
+| Client bundle | Build inspection and unit test | The browser receives only the field names and validation rules. Spam-check, token and mailer code are `server-only` (before Stage 6 a crypto polyfill was shipped by mistake; fixed) |
+| CSP compatibility | DevTools issues on `/contact` | Zod's `new Function` probe violated the new CSP; it now runs with `jitless: true` (fixed in Stage 6) |
+
+**Success is only possible after the provider accepts the message.** `submitContact` returns `success` in exactly two cases:
+1. the mailer returned `{ ok: true, id }`;
+2. the idempotency key belongs to a message that was **previously** delivered that way.
+
+The honeypot also answers with the success text, but only to bots, and sends nothing. There is no code path that reports success for a real submission without a provider id.

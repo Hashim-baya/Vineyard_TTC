@@ -1,6 +1,10 @@
 import { z } from "zod";
 import { contactForm } from "@/lib/content/contact";
 
+// Zod 4 probes `new Function("")` to enable its JIT. The site's Content-Security-Policy (no 'unsafe-eval') blocks
+// that, and Chrome reports a CSP violation on /contact (Stage 6 audit). The form is tiny, so the JIT is not needed.
+z.config({ jitless: true });
+
 const m = contactForm.messages;
 const f = contactForm.fields;
 
