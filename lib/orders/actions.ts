@@ -1,0 +1,17 @@
+"use server";
+
+import { headers } from "next/headers";
+import { RateLimiter } from "@/lib/contact/rate-limit";
+import type { OrderFormState } from "./form-state";
+import { resendOrderMailer } from "./mailer";
+import { submitOrder } from "./submit";
+
+/** 10 orders per IP per hour (in memory; same limitation as the contact form, see docs/contact-form.md). */
+const orderRateLimiter = new RateLimiter(10, 60 * 60 * 1000);
+
+/** Server Action behind the checkout dialog. Works with and without JavaScript. */
+export async function placeOrder(_prev: OrderFormState, form: FormData): Promise<OrderFormState> {
+  const h = await headers();
+  const clientKey = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "unknown";
+  return submitOrder(form, { mailer: resendOrderMailer, limiter: orderRateLimiter, clientKey });
+}

@@ -3,18 +3,9 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import type { LandingSlide } from "@/lib/content/landing";
+import { QuoteMarks } from "@/components/ui/QuoteMarks";
 import { images } from "@/lib/images";
 import s from "./Poster.module.css";
-
-/** Two heavy closing quotation marks (block + tail), like the reference quote card. */
-function QuoteMarks() {
-  return (
-    <svg className={s.quoteMarks} viewBox="0 0 120 110" aria-hidden="true" focusable="false">
-      <path d="M0 0h48v62L20 110H0l14-48H0z" />
-      <path d="M68 0h48v62l-28 48H68l14-48H68z" />
-    </svg>
-  );
-}
 
 /**
  * Hero slider: the photos fill the whole screen and cross-fade every `interval` ms; each slide's text shows over
@@ -44,7 +35,7 @@ export function PosterHero({ slides, interval }: { slides: readonly LandingSlide
                 alt=""
                 fill
                 sizes="100vw"
-                quality={85}
+                quality={90}
                 priority={i === 0}
                 loading={i === 0 ? undefined : "eager"}
                 style={{ objectPosition: slide.focus }}
@@ -76,7 +67,7 @@ export function PosterHero({ slides, interval }: { slides: readonly LandingSlide
             </div>
           ))}
         </div>
-        <QuoteMarks />
+        <QuoteMarks className={s.quoteMarks} />
       </section>
     </>
   );

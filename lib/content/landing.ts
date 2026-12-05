@@ -27,6 +27,7 @@ export const landing = {
     items: [
       { label: "About Us", href: "/about" },
       { label: "Services", href: "/services" },
+      { label: "Publications", href: "/publications" },
       { label: "Vineyard Insights", href: "/vineyard-insights" },
     ] satisfies readonly Link[],
   },

@@ -1,3 +1,4 @@
+import { books } from "@/lib/content/books";
 import { articles } from "@/lib/content/insights";
 import { contact } from "@/lib/site";
 
@@ -19,8 +20,12 @@ export const subNav: Readonly<Record<string, readonly SubNavItem[]>> = {
   "/services": [
     { label: "What We Offer", href: "/services#what-we-offer" },
     { label: "Our Key Focus Areas", href: "/services#key-focus" },
-    { label: "Publications", href: "/services#publications" },
+    { label: "Publications", href: "/publications" },
     { label: "Book a Session", href: "/services#book-session" },
+  ],
+  "/publications": [
+    { label: "All Publications", href: "/publications" },
+    ...books.map((b) => ({ label: b.title, href: `/publications/${b.slug}` })),
   ],
   "/vineyard-insights": [
     { label: "All Articles", href: "/vineyard-insights" },
