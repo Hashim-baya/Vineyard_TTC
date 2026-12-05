@@ -8,7 +8,7 @@ import { images } from "@/lib/images";
  */
 export function Clients() {
   return (
-    <section className="sppb-section py-[75px]">
+    <section id="clients" className="sppb-section py-[75px]">
       <div className="container-bs">
         <div className="mb-[50px] text-center">
           <h3 className="mb-[15px]">{clients.heading}</h3>

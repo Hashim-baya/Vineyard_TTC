@@ -6,9 +6,9 @@ import { OffCanvas } from "./OffCanvas";
 import { StickyHeader } from "./StickyHeader";
 
 /**
- * Site header (Helix Ultimate #sp-header), same box structure as the original so the geometry matches:
- * a logo column (inline-flex box 86px tall, 50px below 992px, holding the 87px logo) and a right column that
- * vertically centres the main menu and the off-canvas toggler. Header height 86px / 50px (576–991px) / 40px.
+ * Site header (Helix Ultimate #sp-header) on a band in the logo's blue: a logo column (the logo on a white card,
+ * sized to fit the header) and a right column that vertically centres the main menu and the off-canvas toggler.
+ * Header height 86px / 50px (576–991px) / 40px.
  */
 export function Header() {
   const logo = images.logo;
@@ -17,8 +17,9 @@ export function Header() {
       <div className="container-bs">
         <div className="-mx-[15px] flex">
           <div className="flex-none px-[15px]">
-            <div className="inline-flex h-[50px] items-center lg:h-[86px]">
-              <Link href="/" className="block m-0 p-0 text-[24px] leading-[24px]">
+            <div className="inline-flex h-[40px] items-center sm:h-[50px] lg:h-[86px]">
+              {/* White card: the logo's own blue ring would disappear on the blue header. */}
+              <Link href="/" className="m-0 block rounded-[8px] bg-white/95 px-[6px] py-[4px] text-[24px] leading-[24px] lg:rounded-[12px] lg:px-[10px]">
                 <Image
                   src={logo.src}
                   width={logo.width}
@@ -26,7 +27,7 @@ export function Header() {
                   alt={logo.alt}
                   priority
                   sizes="210px"
-                  className="block h-[87px] w-auto max-w-none align-middle"
+                  className="block h-[30px] w-auto max-w-none align-middle sm:h-[40px] lg:h-[70px]"
                 />
               </Link>
             </div>

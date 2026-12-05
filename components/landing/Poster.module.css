@@ -1,0 +1,385 @@
+/*
+ * Full-screen home "poster": one screen, never scrolls. The hero photo fills the whole screen; the logo and
+ * contacts sit in a header band in the logo's blue; the slide text sits on the photo in the middle; the
+ * search pill, link list and CTA pill sit on the photo at the bottom, over a dark gradient that keeps the white
+ * text readable. Every size is tied to the viewport height (clamp + dvh).
+ */
+.poster {
+  --blue: #2c4fe6;
+  --navy: #0e1733;
+  --line: rgba(255, 255, 255, 0.28);
+  /* The blue of the Vineyard logo (sampled from vineyard-logo.png). */
+  --logo-blue: #1ba9ca;
+  --pad-top: clamp(12px, 3dvh, 40px);
+  --pad-x: clamp(16px, 5vw, 72px);
+
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "top top"
+    "quote quote"
+    "menu cta";
+  column-gap: clamp(12px, 3vw, 48px);
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  padding: var(--pad-top) var(--pad-x) clamp(12px, 3.5dvh, 44px);
+  background: var(--navy);
+  color: #fff;
+}
+
+/* ---------- Hero photos: the whole screen, behind everything; they cross-fade ---------- */
+.hero {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.heroSlide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 900ms ease;
+}
+.heroSlideActive {
+  opacity: 1;
+}
+/* Each slide's object-position (its focus) is set inline, so the trainer stays in view however it is cropped. */
+.heroSlide img {
+  object-fit: cover;
+}
+/* Dark band at the bottom and a soft shade in the centre, so the links and slide text on the photo stay readable. */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, rgba(14, 23, 51, 0.88) 0%, rgba(14, 23, 51, 0.55) 28%, rgba(14, 23, 51, 0) 55%),
+    radial-gradient(ellipse 60% 45% at 50% 50%, rgba(14, 23, 51, 0.6) 0%, rgba(14, 23, 51, 0.3) 55%, rgba(14, 23, 51, 0) 100%);
+}
+
+/* ---------- Header band (logo blue), full width across the top ---------- */
+.top {
+  grid-area: top;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  /* Bleeds out to the screen edges; its own padding keeps the content where it was. */
+  margin: calc(-1 * var(--pad-top)) calc(-1 * var(--pad-x)) 0;
+  padding: clamp(8px, 1.6dvh, 18px) var(--pad-x);
+  background: var(--logo-blue);
+  box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.45);
+}
+/* The logo sits on a white card (its teal and purple need a light background); it shrinks first on narrow screens. */
+.brand {
+  flex: 0 1 auto;
+  min-width: 0;
+  padding: clamp(4px, 0.8dvh, 8px) clamp(8px, 1.2dvh, 14px);
+  border-radius: clamp(10px, 1.6dvh, 16px);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 14px -8px rgba(0, 0, 0, 0.4);
+}
+.brand img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: clamp(40px, 8dvh, 84px);
+}
+
+.contacts {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: clamp(11px, 1.6dvh, 15px);
+  line-height: 1.3;
+}
+.contacts li + li {
+  margin-top: clamp(4px, 0.8dvh, 8px);
+}
+/* Navy on the logo blue: about 7:1 contrast (white would be about 2.6:1, too low for small text). */
+.contacts a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--navy);
+  font-weight: 600;
+}
+.contacts a:hover,
+.contacts a:focus-visible {
+  color: #fff;
+}
+.contactIcon {
+  display: inline-flex;
+  flex: none;
+  width: 1.9em;
+  height: 1.9em;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.85em;
+}
+
+/* ---------- Slide text: straight on the photo, styled like the reference quote ---------- */
+.quote {
+  --quote-blue: #8fb0ff;
+
+  grid-area: quote;
+  align-self: center;
+  justify-self: center;
+  display: grid;
+  /* Marks above the text, everything centred on the screen. */
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "marks"
+    "body";
+  row-gap: clamp(8px, 1.6dvh, 18px);
+  width: min(100%, 760px);
+  margin: clamp(10px, 2dvh, 24px) 0;
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65), 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+/* The slides share one grid cell, so the block is as tall as the longest one and never jumps. */
+.quoteBody {
+  grid-area: body;
+  display: grid;
+  align-self: center;
+}
+.quoteSlide {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transition: opacity 600ms ease;
+}
+.quoteSlideActive {
+  opacity: 1;
+}
+/* Lead line: sentence case, like "Knowing who you are is the beginning of existence-". */
+.quoteKicker {
+  margin: 0 0 0.35em;
+  font-size: clamp(16px, 3dvh, 30px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-transform: lowercase;
+}
+.quoteKicker::first-letter {
+  text-transform: uppercase;
+}
+/* Emphasis line: heavy blue capitals, like "IDENTITY!" (a lighter blue, readable on the photo). */
+.quoteHeading {
+  margin: 0;
+  color: var(--quote-blue);
+  font-size: clamp(18px, 3.8dvh, 40px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+.quoteMarks {
+  grid-area: marks;
+  justify-self: center;
+  width: auto;
+  height: clamp(36px, 8dvh, 84px);
+  fill: var(--quote-blue);
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.5));
+}
+
+/* Short landscape screens (phones turned sideways): keep the text compact. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .quoteKicker {
+    font-size: 13px;
+  }
+  .quoteHeading {
+    font-size: 17px;
+  }
+  .quoteMarks {
+    height: 28px;
+  }
+}
+
+/* ---------- Bottom-left: search pill + links ---------- */
+.menu {
+  grid-area: menu;
+  align-self: end;
+  width: min(100%, 300px);
+  font-size: clamp(13px, 2dvh, 18px);
+  white-space: nowrap;
+}
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: clamp(32px, 4.6dvh, 44px);
+  padding: 0 4px 0 1.3em;
+  margin-bottom: clamp(4px, 1dvh, 10px);
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+}
+.search:hover,
+.search:focus-visible {
+  color: #fff;
+  background: #1b264d;
+}
+.searchIcon {
+  display: inline-flex;
+  height: calc(100% - 6px);
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--blue);
+}
+.links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+.item {
+  position: relative;
+}
+.item + .item {
+  border-top: 1px solid var(--line);
+}
+.row {
+  display: flex;
+  align-items: center;
+}
+.rowLink {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 0.8em;
+  padding: clamp(5px, 1.1dvh, 11px) 0.4em clamp(5px, 1.1dvh, 11px) 0.6em;
+  color: #fff;
+  font-weight: 600;
+}
+.rowLink::before {
+  content: "";
+  flex: none;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: #6f8bff;
+}
+/* Same hover as the header menu bar: the link turns light, and its dropdown opens. */
+.rowLink:hover,
+.rowLink:focus-visible,
+.rowOpen .rowLink {
+  color: #c9d6ff;
+}
+.toggle {
+  display: inline-flex;
+  align-self: stretch;
+  align-items: center;
+  padding: 0 0.4em;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: inherit;
+}
+.row > .chevron {
+  margin-right: 0.4em;
+}
+.chevron {
+  margin-left: auto;
+  font-size: 0.85em;
+  transition: transform 200ms;
+}
+.rowOpen .chevron,
+.row:hover .chevron {
+  transform: translateX(3px);
+  color: #c9d6ff;
+}
+
+/* Dropdown: a white card. Narrow screens: it opens upwards over the list; wider: to the right of the link. */
+.flyout {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  z-index: 5;
+  width: min(300px, calc(100vw - 2 * var(--pad-x)));
+  padding-bottom: 6px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition:
+    opacity 200ms,
+    transform 200ms,
+    visibility 200ms;
+  white-space: normal;
+  text-shadow: none;
+}
+@media (min-width: 768px) {
+  .flyout {
+    bottom: 0;
+    left: 100%;
+    width: 280px;
+    padding: 0 0 0 10px;
+    transform: translateX(-4px);
+  }
+}
+.flyoutOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.flyoutList {
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 30px -10px rgba(14, 23, 51, 0.45);
+}
+.flyoutLink {
+  display: block;
+  padding: 10px 18px;
+  border-left: 3px solid transparent;
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: background-color 200ms, border-color 200ms;
+}
+.flyoutLink:hover,
+.flyoutLink:focus-visible {
+  border-left-color: var(--logo-blue);
+  background: #eef8fb;
+  color: var(--navy);
+}
+
+/* ---------- Bottom-right: CTA pill ---------- */
+.cta {
+  grid-area: cta;
+  align-self: end;
+  justify-self: end;
+}
+.ctaPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.25em 0.9em;
+  border: 1.5px solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  font-size: clamp(11px, 1.7dvh, 15px);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.ctaPill:hover,
+.ctaPill:focus-visible {
+  background: #fff;
+  color: var(--navy);
+}

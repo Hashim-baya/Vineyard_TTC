@@ -32,7 +32,7 @@ export function StickyHeader({ children }: { children: ReactNode }) {
       <header
         ref={ref}
         id="sp-header"
-        className={`z-[99] h-[40px] w-full bg-white shadow-[0_0_4px_0_rgba(0,0,0,0.1)] sm:h-[50px] lg:h-[86px] ${
+        className={`z-[99] h-[40px] w-full bg-header shadow-[0_0_4px_0_rgba(0,0,0,0.1)] sm:h-[50px] lg:h-[86px] ${
           sticky ? "fixed top-0 left-0 z-[9999] animate-[spFadeInDown_0.5s]" : "relative animate-[spFadeIn_0.5s]"
         }`}
       >

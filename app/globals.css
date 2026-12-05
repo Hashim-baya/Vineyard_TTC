@@ -25,6 +25,9 @@
   --color-section-alt: #f9f9f9;
   --color-sppb-button: #4eaac8;
   --color-danger: #a51f18;
+  /* Header band: the blue of the Vineyard logo (sampled from vineyard-logo.png), with navy text (about 7:1). */
+  --color-header: #1ba9ca;
+  --color-header-ink: #0e1733;
 }
 
 /* Bootstrap .container (the original's content width), padding 15px as in Helix Ultimate. */

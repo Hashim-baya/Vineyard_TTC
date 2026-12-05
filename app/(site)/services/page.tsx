@@ -1,6 +1,10 @@
 import { faBookOpenReader, faBullhorn, faChalkboardUser, faCommentMedical } from "@fortawesome/free-solid-svg-icons";
 import type { Metadata } from "next";
 import Image from "next/image";
+import { BookSession } from "@/components/home/sections/BookSession";
+import { Features } from "@/components/home/sections/Features";
+import { WhatWeOffer } from "@/components/home/sections/WhatWeOffer";
+import { WhoWeAre } from "@/components/home/sections/WhoWeAre";
 import { RichText } from "@/components/sections/RichText";
 import { AnimatedHeading } from "@/components/sppb/AnimatedHeading";
 import { Divider } from "@/components/sppb/Divider";
@@ -68,7 +72,7 @@ export default function ServicesPage() {
       </section>
 
       {/* What we offer (background #F9F9F9, padding 70px 0 20px) */}
-      <section className="sppb-section bg-[#f9f9f9] pt-[70px] pb-[20px]">
+      <section id="what-we-offer" className="sppb-section bg-[#f9f9f9] pt-[70px] pb-[20px]">
         <div className="container-bs">
           <div className="sppb-row">
             <div className="sppb-col text-center">
@@ -117,7 +121,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Our key focus area (padding 75px 0 10px) */}
-      <section className="sppb-section pt-[75px] pb-[10px]">
+      <section id="key-focus" className="sppb-section pt-[75px] pb-[10px]">
         <div className="container-bs">
           <div className="text-center">
             <Wow animation="fadeInUp" delay={100}>
@@ -163,7 +167,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Get a copy (padding 10px 0 75px): typing headline + WhatsApp, and the publications carousel */}
-      <section className="sppb-section pt-[10px] pb-[75px]">
+      <section id="publications" className="sppb-section pt-[10px] pb-[75px]">
         <div className="container-bs">
           <div className="sppb-row">
             <div className="sppb-col sppb-col-6">
@@ -183,6 +187,12 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+      {/* Former home sections */}
+      <Features />
+      <WhoWeAre />
+      <WhatWeOffer />
+      <BookSession />
     </>
   );
 }

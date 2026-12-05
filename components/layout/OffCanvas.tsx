@@ -73,11 +73,11 @@ export function OffCanvas() {
 
   return (
     <>
-      {/* ml: 20px, plus the 20px of the original's empty desktop "header-modules" box before the toggler. */}
+      {/* Phones and tablets only: on desktop (≥992px) the menu bar with its dropdowns replaces this toggler. */}
       <button
         ref={toggler}
         type="button"
-        className="ml-5 inline-flex h-[50px] items-center border-0 bg-transparent p-0 text-[20px] lg:ml-10 lg:h-[86px]"
+        className="ml-5 inline-flex h-[50px] items-center border-0 bg-transparent p-0 text-[20px] lg:hidden"
         aria-label="Menu"
         title="Menu"
         aria-expanded={open}

@@ -45,7 +45,7 @@ export default function ContactPage() {
               <div className="mb-6" />
             </div>
           </div>
-          <h2>{contactPage.formHeading}</h2>
+          <h2 id="contact-form">{contactPage.formHeading}</h2>
           <Suspense fallback={<ContactForm token="" initialKey="" />}>
             <ContactFormWithToken />
           </Suspense>

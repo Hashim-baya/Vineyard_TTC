@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { Counters } from "@/components/home/sections/Counters";
+import { WhyChooseUs } from "@/components/home/sections/WhyChooseUs";
 import { PageTitle } from "@/components/layout/PageTitle";
 import { Accordion } from "@/components/sppb/Accordion";
 import { Clients } from "@/components/sppb/Clients";
@@ -34,7 +36,7 @@ export default function AboutPage() {
       <PageTitle title={about.title} crumbs={[{ label: "Home", href: "/" }, { label: about.title, href: null }]} />
 
       {/* Who we are (padding 70px 0 30px) */}
-      <section className="sppb-section pt-[70px] pb-[30px]">
+      <section id="who-we-are" className="sppb-section pt-[70px] pb-[30px]">
         <div className="container-bs text-center">
           <Wow animation="fadeInUp" delay={100}>
             <h6>
@@ -52,7 +54,7 @@ export default function AboutPage() {
       </section>
 
       {/* Award image + accordion (padding 30px 0 75px) */}
-      <section className="sppb-section pt-[30px] pb-[75px]">
+      <section id="mission-vision-values" className="sppb-section pt-[30px] pb-[75px]">
         <div className="container-bs">
           <div className="sppb-row">
             <div className="sppb-col sppb-col-6">
@@ -98,8 +100,12 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Former home sections */}
+      <WhyChooseUs />
+      <Counters />
+
       {/* Meet the team: heading (background #f9f9f9, padding 70px 0) */}
-      <section className="sppb-section bg-[#f9f9f9] py-[70px]">
+      <section id="team" className="sppb-section bg-[#f9f9f9] py-[70px]">
         <div className="container-bs text-center">
           <h3 className="mb-2 inline-block">{team.heading}</h3>
           <p>{team.text}</p>
